@@ -39,7 +39,7 @@ export interface AppState {
   mode: Mode;
   screen: 'home' | 'play';
   pf: 'all' | 'miss';
-  sub: 'plan' | 'train' | 'cat' | 'pool' | null;
+  sub: 'plan' | 'train' | 'cat' | 'pool' | 'new' | null;
   cat: number;
   set: { c: number; s: number; ids: string[] } | null;
   sres: Record<string, number>;

@@ -1,0 +1,642 @@
+{
+ "mx-front": {
+  "theme": "Mixed",
+  "title": "At the front in mixed",
+  "lesson": "Mixed: the front player stays at the net, the back player covers the whole width at the back.",
+  "steps": [
+   {
+    "q": "Mixed: you play at the front, your partner smashes straight from the back corner. Tap where you stand at the net.",
+    "why": {
+     "best": "On the short service line, slightly towards the smash side. From there you intercept straight blocks at the net and still reach shuttles through the middle. Your partner covers the whole width at the back.",
+     "good": "Close. Stay nearer the short service line and slightly towards the smash side."
+    }
+   }
+  ]
+ },
+ "mx-return": {
+  "theme": "Mixed",
+  "title": "Return in mixed",
+  "lesson": "In mixed, avoid lifting. A push or a net shot keeps the shuttle down.",
+  "steps": [
+   {
+    "q": "Mixed: A serves short to you. You meet the shuttle just above the tape. What do you play?",
+    "opts": [
+     [
+      "Push into the side of the midcourt",
+      "A push past the front player into the side of the midcourt forces the back player forward and low. Then you attack."
+     ],
+     [
+      "Tight net shot",
+      "Good if it is really tight. But the front player is right at the net and can easily play it back."
+     ],
+     [
+      "Drive at the back player",
+      "The back player is waiting for exactly that and attacks the flat shuttle hard."
+     ],
+     [
+      "High lift to the back",
+      "In mixed a lift is almost always a gift: the back player smashes, and you are not set up to defend because you are at the front."
+     ]
+    ]
+   }
+  ]
+ },
+ "mx-back": {
+  "theme": "Mixed",
+  "title": "At the back in mixed",
+  "lesson": "At the back in mixed: hit steeply down, ideally into the middle. Hitting up means defending.",
+  "steps": [
+   {
+    "q": "Mixed: you play at the back, your partner at the front. The opponent plays a mid-height shuttle into your midcourt. What do you play?",
+    "opts": [
+     [
+      "Half smash into the middle",
+      "Steeply down and into the middle: the front player cannot intercept, the back player has to hit up. Your partner stays at the front for the next shuttle."
+     ],
+     [
+      "Drop just over the net",
+      "Keeps the shuttle down. But the front player is close and can play it back tight."
+     ],
+     [
+      "Hard smash to the sideline",
+      "A lot of risk for little gain: shuttles close to the line often go out, and a cross-court block makes you run."
+     ],
+     [
+      "Clear to the back",
+      "You give away the attack. In mixed your partner at the front then has to defend against a smash."
+     ]
+    ]
+   }
+  ]
+ },
+ "mx-cover": {
+  "theme": "Mixed",
+  "title": "The whole width",
+  "lesson": "The back player in mixed covers the whole width alone: back to the middle after every shot.",
+  "steps": [
+   {
+    "q": "Mixed: you play at the back and have just played a straight drop to the net. Tap where you go now.",
+    "why": {
+     "best": "Back to the middle of the rear court, a little in front of the doubles long service line. From there you reach lifts to both corners. Your partner stays at the front and takes everything at the net.",
+     "good": "Close. Move more into the middle so both back corners are the same distance away."
+    }
+   }
+  ]
+ },
+ "s2-late-net": {
+  "theme": "Singles",
+  "title": "Late at the net",
+  "lesson": "Late and low at the net: lift high and deep to buy time.",
+  "steps": [
+   {
+    "q": "Singles: the opponent plays a drop. You arrive late, the shuttle is already well below the tape. What do you play?",
+    "opts": [
+     [
+      "High lift deep into the corner",
+      "You are late and the shuttle is low. A high, deep lift gives you time to get back to the middle."
+     ],
+     [
+      "Tight net shot back",
+      "Good if it ends up really tight. Because you are late it often floats too high, and the opponent kills it."
+     ],
+     [
+      "Cross-court net shot",
+      "The long path along the net gives the opponent time, and an inaccurate cross arrives high."
+     ],
+     [
+      "Flat push into the midcourt",
+      "From that low you cannot push down. The shuttle rises and lands right in front of the opponent in the middle: an easy smash."
+     ]
+    ]
+   }
+  ]
+ },
+ "s2-return-high": {
+  "theme": "Singles",
+  "title": "Returning a high serve",
+  "lesson": "From the very back in singles the smash is weak. A drop or a clear to the corners moves the opponent out of the middle.",
+  "steps": [
+   {
+    "q": "Singles: the opponent serves high and deep into the middle. You are well under the shuttle at the back line. What do you play?",
+    "opts": [
+     [
+      "Steep drop into a front corner",
+      "The opponent stands in the middle. A steep drop into the corner forces them forward and to hit up."
+     ],
+     [
+      "Clear deep into a corner",
+      "Solid: they have to go far back. But the high shuttle gives them time."
+     ],
+     [
+      "Smash from the back line",
+      "From the very back the smash is slow. The opponent is ready, blocks short, and you are far from the net."
+     ],
+     [
+      "Short clear into the middle",
+      "A short, high shuttle into the middle is exactly what the opponent is waiting for: they smash."
+     ]
+    ]
+   }
+  ]
+ },
+ "s2-open-corner": {
+  "theme": "Singles",
+  "title": "The open corner",
+  "lesson": "When the opponent is deep in a corner: attack, away from them.",
+  "steps": [
+   {
+    "q": "Singles: your clear pushed the opponent deep into the corner. Their return comes high into your midcourt. What do you play?",
+    "opts": [
+     [
+      "Steep smash into the open side",
+      "The opponent is deep in the other corner. A steep smash away from them is very hard to reach."
+     ],
+     [
+      "Drop into the open front corner",
+      "Also strong: from one back corner to the opposite front corner is the longest path on court. The smash is faster, though."
+     ],
+     [
+      "Clear to the other corner",
+      "They have to run, but the high shuttle gives them time. With a chance like this you waste the attack."
+     ],
+     [
+      "Clear back to the opponent",
+      "You play exactly where they already are and give them time to recover."
+     ]
+    ]
+   }
+  ]
+ },
+ "s2-cross-base": {
+  "theme": "Singles",
+  "title": "After the cross-court lift",
+  "lesson": "The base is not a fixed spot: shift towards the side the fast straight shots come from.",
+  "steps": [
+   {
+    "q": "Singles: you lift cross-court into the back corner. Tap where you go now.",
+    "why": {
+     "best": "To the middle, but slightly towards the side the opponent is on now. Their straight shots are shorter and faster, you must reach those first. You have more time for cross-court shots.",
+     "good": "Close. Move a little more towards the opponent’s side: straight shots arrive faster."
+    }
+   }
+  ]
+ },
+ "dc-hold-flick": {
+  "theme": "Deception & tempo",
+  "title": "Hold and flick",
+  "lesson": "Deception works against opponents who move early: hold the racket briefly, then decide.",
+  "steps": [
+   {
+    "q": "A rushes forward on every one of your net shots. The shuttle arrives just below the tape. What do you play?",
+    "opts": [
+     [
+      "Hold, then flick over A",
+      "A comes to the net every time. If you hold the racket briefly and then flick, A is already moving: the shuttle goes over them into the open corner."
+     ],
+     [
+      "Tight net shot",
+      "Solid, but A expects exactly that and is already there."
+     ],
+     [
+      "Push at A",
+      "A is at the front and blocks it straight back."
+     ],
+     [
+      "High lift without deception",
+      "You give away the attack without the opponent being under any pressure."
+     ]
+    ]
+   }
+  ]
+ },
+ "dc-slow-drop": {
+  "theme": "Deception & tempo",
+  "title": "Slow instead of fast",
+  "lesson": "Change the pace: against deep defence a slow drop is often more dangerous than another smash.",
+  "steps": [
+   {
+    "q": "Both opponents defend deep and are ready. You get a high shuttle in the middle. What do you play?",
+    "opts": [
+     [
+      "Slow drop into the middle at the net",
+      "Both opponents are deep and waiting for the smash. A slow drop into the middle forces them forward and to hit up. Your partner at the front is already waiting."
+     ],
+     [
+      "Smash into the middle",
+      "Not wrong, but against a deep, ready defence the smash often comes back fast."
+     ],
+     [
+      "Smash to the sideline",
+      "A lot of risk: from the middle the way to the line is long, and the defence is ready."
+     ],
+     [
+      "Clear back",
+      "You give away the attack even though you had it."
+     ]
+    ]
+   }
+  ]
+ },
+ "sv-flick": {
+  "theme": "Serve",
+  "title": "The flick serve",
+  "lesson": "The flick serve is a surprise, not your default: use it when the receiver stands too far forward.",
+  "steps": [
+   {
+    "q": "You serve. A stands right up at the line and attacks every short serve. What do you play?",
+    "opts": [
+     [
+      "Flick serve over A",
+      "A is right up front and wants to attack every short serve. A flick over them catches them on the wrong foot."
+     ],
+     [
+      "Short serve to the T",
+      "The standard serve. Against an opponent standing this far forward, though, it often gets attacked."
+     ],
+     [
+      "Short serve to the sideline",
+      "The path is longer, the shuttle arrives slower, and A gets a better angle."
+     ],
+     [
+      "High serve like in singles",
+      "In doubles the long service line is further forward. High and deep the shuttle goes out, and shorter it gets smashed."
+     ]
+    ]
+   }
+  ]
+ },
+ "sv-after-flick": {
+  "theme": "Serve",
+  "title": "After the flick serve",
+  "lesson": "A flick serve is a lift: afterwards you defend side by side.",
+  "steps": [
+   {
+    "q": "You played a flick serve, A runs back and will smash. Tap where you both stand.",
+    "why": {
+     "best": "After the flick you defend side by side: your partner straight to the shuttle, you cross-court near the centre line. If you stay at the front, the smash into the middle is free.",
+     "good": "Close. The straight defender is in line with the shuttle, the cross-court defender near the centre line."
+    }
+   }
+  ]
+ },
+ "eg-kill": {
+  "theme": "Big points",
+  "title": "At 20-all",
+  "lesson": "When it is close: pressure yes, risk no. Aim for the middle, not the line.",
+  "steps": [
+   {
+    "q": "It is 20-all. The opponent plays a push that comes just over the tape. You are at the front. What do you play?",
+    "opts": [
+     [
+      "Steeply down into the middle",
+      "The shuttle is above the tape, so hit down. The middle gives you the most room to the lines. At 20-all, safety counts."
+     ],
+     [
+      "Tight net shot",
+      "Safe, but you waste the chance to win the point."
+     ],
+     [
+      "Kill to the sideline",
+      "This shot often wins, but at 20-all the risk of hitting it out is too big."
+     ],
+     [
+      "Lift to the back",
+      "You had the shuttle above the tape and hand the attack to the opponent."
+     ]
+    ]
+   }
+  ]
+ },
+ "eg-serve": {
+  "theme": "Big points",
+  "title": "Serving at match point",
+  "lesson": "On big points: your best, safest serve, no experiments.",
+  "steps": [
+   {
+    "q": "Match point for you, you are serving. A stands normally at the line. What do you play?",
+    "opts": [
+     [
+      "Short serve to the T",
+      "Your safest serve. At match point you want to play the rally, not risk the serve."
+     ],
+     [
+      "Short serve to the sideline",
+      "It works, but the path is longer and A gets more angle."
+     ],
+     [
+      "Flick serve",
+      "It can surprise, but A is not standing too far forward. Under pressure the flick often ends up short and gets smashed."
+     ],
+     [
+      "Fast, flat serve",
+      "Flat and fast, the shuttle rises too high and A hits it straight down."
+     ]
+    ]
+   }
+  ]
+ },
+ "rl-defend": {
+  "theme": "Rallies",
+  "title": "From defence to block",
+  "lesson": "Defence: first stand right, then block the smash away from the net player.",
+  "steps": [
+   {
+    "q": "You lift straight into the back corner. B runs there and will smash. Tap where you both stand.",
+    "why": {
+     "best": "Defend side by side: you stand straight to the shuttle, your partner cross-court near the centre line. That covers the straight smash and the shuttle through the middle.",
+     "good": "Close. The straight defender is in line with the shuttle, the cross-court defender near the centre line."
+    }
+   },
+   {
+    "q": "B smashes straight at you. A is at the front, in front of the smasher. What do you play?",
+    "opts": [
+     [
+      "Cross-court block to the net",
+      "A is in front of the smasher. A cross-court block to the net goes away from A, and B is too far back."
+     ],
+     [
+      "Flat cross-court drive",
+      "Can break the attack, but needs good timing against a hard smash."
+     ],
+     [
+      "Straight block to the net",
+      "A is in front of the smasher, waiting for exactly this shuttle."
+     ],
+     [
+      "Mid-height into the middle",
+      "A mid-height shuttle into the middle is a gift for A."
+     ]
+    ]
+   }
+  ]
+ },
+ "rl-attack": {
+  "theme": "Rallies",
+  "title": "Finishing the attack",
+  "lesson": "Attack is a chain: smash, move in, hit down again, until the point is won.",
+  "steps": [
+   {
+    "q": "The opponent lifts short into the midcourt. You are well under it. What do you play?",
+    "opts": [
+     [
+      "Steep smash into the middle",
+      "Steep and into the middle: both defenders hesitate, and there is little angle back."
+     ],
+     [
+      "Smash at B’s body",
+      "Also strong, body smashes are hard to defend. The middle leaves even less angle, though."
+     ],
+     [
+      "Drop to the net",
+      "From such a good position you waste pressure. The drop is better when the opponents are deep."
+     ],
+     [
+      "Clear to the back",
+      "You give away the attack."
+     ]
+    ]
+   },
+   {
+    "q": "Your smash comes back as a short block, your partner takes it at the net. Tap where you go.",
+    "why": {
+     "best": "After the smash, move into the midcourt, centrally behind your partner. If a mid-height shuttle comes back, you can attack again at once.",
+     "good": "Close. Stay central behind your partner, in the midcourt."
+    }
+   },
+   {
+    "q": "A pushes flat into your midcourt, the shuttle is above net height. What do you play?",
+    "opts": [
+     [
+      "Steeply down between them",
+      "Above net height means: hit down. Between both opponents, so they hesitate."
+     ],
+     [
+      "Drive at A’s body",
+      "A is close to the net, a hard shuttle at the body is hard to block. The middle is safer, though."
+     ],
+     [
+      "Cross-court drop to the net",
+      "Takes the pace off even though you are attacking."
+     ],
+     [
+      "Lift to the back",
+      "You switch to defence for no reason."
+     ]
+    ]
+   }
+  ]
+ },
+ "rl-serve": {
+  "theme": "Rallies",
+  "title": "From serve into the rally",
+  "lesson": "After the serve: server at the front, partner at the back. Whatever comes over the net belongs to the front player.",
+  "steps": [
+   {
+    "q": "You served short. A pushes the shuttle into the side of the midcourt. Who takes it?",
+    "opts": [
+     [
+      "Partner",
+      "The server stays at the front and covers the net. The push into the midcourt belongs to the partner at the back, who moves forward."
+     ],
+     [
+      "You",
+      "You can reach it, but then the net is empty and your partner is behind you in the way."
+     ],
+     [
+      "Leave it, it’s going out",
+      "The push lands clearly in, just past the short service line."
+     ]
+    ]
+   },
+   {
+    "q": "The opponent plays the shuttle mid-height through the middle. You are at the front. What do you play?",
+    "opts": [
+     [
+      "Intercept and hit steeply down",
+      "At the net you intercept everything that comes above the tape. Steeply down into the middle."
+     ],
+     [
+      "Intercept, short over the net",
+      "Good, keeps the shuttle down. Hitting down is stronger, though."
+     ],
+     [
+      "Gentle cross-court push into the midcourt",
+      "Not wrong, but too gentle: the shuttle was high enough to attack."
+     ],
+     [
+      "Lift to the back",
+      "You had the shuttle above the tape and give away the attack."
+     ]
+    ]
+   }
+  ]
+ },
+ "fm-attack": {
+  "theme": "Find the mistake",
+  "title": "Who is out of position? Attack",
+  "lesson": "Attack: one at the front, one at the back. Defence: side by side.",
+  "steps": [
+   {
+    "q": "Your partner smashes from the back corner. Which of you is out of position?",
+    "opts": [
+     [
+      "You",
+      "In attack the second player belongs at the front, in front of the smasher and slightly towards the middle. Side by side at the back is a defensive formation: short blocks land free."
+     ],
+     [
+      "Partner",
+      "Your partner is right: they smash from the corner the shuttle flew to."
+     ],
+     [
+      "Both are fine",
+      "Side by side is the defensive formation. When you smash, one player is at the front."
+     ]
+    ]
+   }
+  ]
+ },
+ "fm-defend": {
+  "theme": "Find the mistake",
+  "title": "Who is out of position? Defence",
+  "lesson": "After a lift: side by side. The cross-court defender stands near the centre line.",
+  "steps": [
+   {
+    "q": "You have lifted, B is about to smash. Who is out of position?",
+    "opts": [
+     [
+      "You",
+      "You are right: straight to the shuttle as a defender."
+     ],
+     [
+      "Partner",
+      "After a lift you defend side by side. At the net your partner has no time against the smash, and the middle at the back is open."
+     ],
+     [
+      "Both are fine",
+      "One at the front, one at the back is the attacking formation. Against a smash you stand side by side."
+     ]
+    ]
+   }
+  ]
+ },
+ "fm-receive": {
+  "theme": "Find the mistake",
+  "title": "Who is out of position? Return",
+  "lesson": "On the return: receiver at the front, partner behind, ready for the next shuttle.",
+  "steps": [
+   {
+    "q": "A serves to your partner. Who is out of position?",
+    "opts": [
+     [
+      "You",
+      "The receiver’s partner stands further back. If you are both at the front, the whole back half is open after the return."
+     ],
+     [
+      "Partner",
+      "Your partner is right: close to the short service line to attack short serves."
+     ],
+     [
+      "Both are fine",
+      "Two players level right at the front leave everything open at the back."
+     ]
+    ]
+   }
+  ]
+ },
+ "fm-gap": {
+  "theme": "Find the mistake",
+  "title": "Where is the gap?",
+  "lesson": "Read the defence: if the cross-court defender stands too wide, smash into the middle.",
+  "steps": [
+   {
+    "q": "You are about to smash from the back corner. Which opponent is out of position?",
+    "opts": [
+     [
+      "A",
+      "A is right: in line with the shuttle, ready for the straight smash."
+     ],
+     [
+      "B",
+      "The cross-court defender belongs near the centre line. B is at the sideline, so the smash into the middle is free."
+     ],
+     [
+      "Both are fine",
+      "Look at the space between A and B: there is a lot of room in the middle."
+     ]
+    ]
+   }
+  ]
+ },
+ "cl-block": {
+  "theme": "Calling",
+  "title": "Who takes the block?",
+  "lesson": "Whatever drops at the net in front of the front player is theirs. The back player stays back.",
+  "steps": [
+   {
+    "q": "You smash, your partner is at the front. The opponent blocks short over the net. Who takes the shuttle?",
+    "opts": [
+     [
+      "Partner",
+      "The block lands right in front of your partner. They take it, you stay back and cover the width."
+     ],
+     [
+      "You",
+      "You arrive too late and run into your partner. Then everything at the back is open."
+     ],
+     [
+      "Leave it, it’s going into the net",
+      "The block goes over the net and falls in."
+     ]
+    ]
+   }
+  ]
+ },
+ "cl-middle": {
+  "theme": "Calling",
+  "title": "Smash down the middle",
+  "lesson": "Smash down the middle: the cross-court defender takes it. That is why they stand near the centre line.",
+  "steps": [
+   {
+    "q": "You defend side by side. B smashes from the corner down the middle between you. Who takes it?",
+    "opts": [
+     [
+      "You",
+      "You are the cross-court defender near the centre line: the shuttle down the middle is yours. Your partner covers the straight side."
+     ],
+     [
+      "Partner",
+      "Your partner covers the straight smash on their side. If you both go, you collide or nobody hits it."
+     ],
+     [
+      "Leave it, it’s going out",
+      "The smash lands in the middle of the court."
+     ]
+    ]
+   }
+  ]
+ },
+ "cl-out": {
+  "theme": "Calling",
+  "title": "Hit it or leave it?",
+  "lesson": "A flat shuttle flying past your shoulder towards the sideline often goes out. Leave it and call “out”.",
+  "steps": [
+   {
+    "q": "A plays a hard, flat drive past your shoulder towards the sideline. What do you do?",
+    "opts": [
+     [
+      "Leave it, it’s going out",
+      "The drive is aimed too wide and is no longer rising. Leave it: it lands outside the sideline."
+     ],
+     [
+      "You",
+      "You save a shuttle that would have been out, and play it back from a bad position."
+     ],
+     [
+      "Partner",
+      "Your partner is on the other side and cannot get there."
+     ]
+    ]
+   }
+  ]
+ }
+}

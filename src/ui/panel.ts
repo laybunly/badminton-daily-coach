@@ -1,6 +1,6 @@
 // Question / answer panel below the court.
 import { S, T, P, ST, TG, G, MAT, NAME, LET, LANG, gradeOf } from '../state';
-import type { Grade, Pt, ShotOption, Target } from '../puzzles/types';
+import type { Grade, PickOption, Pt, ShotOption, Target } from '../puzzles/types';
 import { CATS } from '../puzzles/catalog';
 import { PRACT, getDaily } from '../daily/plan';
 import { renderSVG } from '../court/render';
@@ -53,7 +53,7 @@ export function renderPanel(){
       h+=`<div class="verdict"><span class="badge g-${a.g}">${G[a.g].l}</span>${per}<p>${linkify(why)}</p></div>`+next;
     }
   } else if(!a){
-    h+=`<p class="q">${linkify(st.q)}</p><div class="opts">`+st.options.map((o: ShotOption,i: number)=>
+    h+=`<p class="q">${linkify(st.q)}</p>${st.type==='pick'&&st.options.some((o: PickOption)=>o.who)?`<p class="hint">${T.pickHint}</p>`:''}<div class="opts">`+st.options.map((o: ShotOption,i: number)=>
       `<button class="opt" data-opt="${i}" ${!S.ready?'disabled':''}><span class="k">${LET[i]}</span><span class="lbl">${o.t}</span></button>`).join('')+`</div>`;
   } else {
     const vi=S.view!=null?S.view:a.i!, o=st.options[vi];
@@ -66,18 +66,21 @@ export function renderPanel(){
   panel.innerHTML=h;
 }
 
+/** Answers with option i, or, once answered, shows option i's explanation. */
+export function chooseOpt(i: number){
+  const st=ST() as any;
+  if(!S.answers[S.si]){S.answers[S.si]={i,g:st.options[i].g};S.phase='answered';S.view=null;if(S.si===P().steps.length-1)finish();}
+  else S.view=i;
+  renderSVG(); renderPanel(); panel.scrollTop=0;
+}
+
 export function initPanel(){
   panel.addEventListener('keydown',e=>{const tg=e.target as HTMLElement, t=tg.closest&&tg.closest<HTMLElement>('.term');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();showTerm(t.dataset.term!);}});
   panel.addEventListener('click',e=>{
     const tg=e.target as HTMLElement, tm=tg.closest<HTMLElement>('.term'); if(tm){showTerm(tm.dataset.term!);return;}
     const b=tg.closest('button'); if(!b) return;
     const st=ST() as any;
-    if(b.dataset.opt!=null){
-      const i=+b.dataset.opt;
-      if(!S.answers[S.si]){S.answers[S.si]={i,g:st.options[i].g};S.phase='answered';S.view=null;if(S.si===P().steps.length-1)finish();}
-      else S.view=i;
-      renderSVG(); renderPanel(); panel.scrollTop=0; return;
-    }
+    if(b.dataset.opt!=null){chooseOpt(+b.dataset.opt);return;}
     if(b.dataset.who){S.active=b.dataset.who;renderSVG();renderPanel();return;}
     const act=b.dataset.act;
     if(act==='lock'){

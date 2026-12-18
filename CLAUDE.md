@@ -33,11 +33,18 @@ Owner: B (German speaker; app UI is German by default, English and French availa
   - `PUZ_DE` hand-written puzzles + `PUZ_EN_TEXT` English overlay + `PUZ_FR_TEXT` French overlay (`text.fr.json`,
     also holds the French level-variant texts `lvLesson` / step `lv`, since `Bi<>` in the German data is de/en only).
   - `GEN`: 250 generated training puzzles from `CATS` via `mkShot` / `mkPlace` (10+ categories, 5 sets × 5).
+  - New batches are appended after the original 287 (`data/batch2.{de,en,fr}.json`, field `v: 2`), so old indexes and codes never move.
+    Batch 2 (24): mixed (`disc: 'm'`), singles, deception/tempo, serve, big points, multi-step rallies,
+    "find the mistake" and calling. Step type `pick`: options point at a player (`who`, optional `fix` = where they should stand)
+    or at nothing ("leave it"); tap the player or the button. Source for batch 2: written as one tri-lingual list, then split into the three files.
+    `v` puzzles stay out of the 55-day plan, `PRACT` and the pre-plan fallback. `#neu` (also `#new`, `#nouveau`) lists them.
   - `buildPuzzles()` applies, in order: language → level variants (`lv`, `lvLesson`) → handedness text swap (`handText`)
     → backhand shift for `bhY` targets (beginner 30, intermediate 20, advanced 0) → tolerance `TOL`
     (beginner 1.25, intermediate 1, advanced 0.8) → seeded option shuffle.
 - Daily set: fixed plan `buildPlan()`, `PLAN_START=4`, 2 easy + 2 medium + 1 hard, no repeated category per day,
-  55 days. `prefKey()` returns `'d-p2'` (bumping it changes today's set). `#plan` opens a plan preview.
+  55 days (ended 29 Nov 2026). From day 59 `buildPlan2()`: all puzzles (doubles, singles, mixed, training), up to 2 new ones a day
+  until all were shown, the rest cycles; same tier mix and category rule. Later batches change only future days (a day's set is
+  stored when opened). `prefKey()` returns `'d-p2'` (bumping it changes today's set). `#plan` opens a plan preview.
 - Streak by days; Elo-like rating counts only the first attempt outside the daily set.
 - Storage: `store.get/set` on localStorage (keys prefixed `cs_`) with in-memory `MEM` fallback.
   `PREFS = {discs:['d'], level, hand, stats, set:true}` saved under `prefs3`. Settings changes after answering are deferred via `S.pend`.
@@ -67,19 +74,22 @@ The owner often works from the phone (Claude app → Code, cloud session on this
   Straight smash from the back corner is usually best. Receive lifts wider and deeper.
 - Front player stays at the net after a lift over them.
 - Partner and opponents are always right-handed; user can be left-handed (avoid backhand except for advanced).
-- Generated puzzles still need a coach review.
+- Generated puzzles and batch 2 still need a coach review.
 
 ## Removed on purpose – don't re-add
 3D view, pause button, correction animation, "Ergebnis ansehen" step (explanation + next button shows right after answering).
 
 ## Testing
 `npm test` runs everything (also in GitHub Actions on every PR). Run it before every commit.
-- `tests/unit/golden.test.ts` (vitest): data, codes, plan, 400 days of daily sets and all 12 lang/level/hand builds must equal
-  the legacy app (`tests/golden/legacy.json`, regenerated from `legacy/index.html` by `npm run golden`).
+- `tests/unit/golden.test.ts` (vitest): data, codes, plan, the daily sets up to the end of the 55-day plan and all 12
+  lang/level/hand builds must equal the legacy app for the original 287 puzzles (`tests/golden/legacy.json`, regenerated from
+  `legacy/index.html` by `npm run golden`). New puzzles and strings may only be added.
+- `tests/unit/batches.test.ts`: new puzzles well-formed (one best answer, inside the court, all languages), own codes,
+  second plan (5 a day, tier mix, no category twice, every new puzzle within 3 weeks, no repeat within 30 days).
 - `tests/e2e/parity.spec.ts` (Playwright): new build vs legacy side by side, same DOM after every click, same localStorage and events.
 - `tests/unit/french.test.ts`: French has no legacy reference; every fr build must equal the en build apart from the texts,
   be fully translated, and the left-handed swap must hit the same texts as in English. Golden tests ignore the `fr` fields.
-- `tests/e2e/flows.spec.ts`: all 287 puzzles played through (de/int/R, en/beg/L, de/adv/R, fr/beg/L) without console errors,
+- `tests/e2e/flows.spec.ts`: all puzzles played through (de/int/R, en/beg/L, de/adv/R, fr/beg/L) without console errors,
   code links, `#plan`, report event, opt-out hashes, storage keys, PWA.
 
 ## Roadmap (agreed with the owner)

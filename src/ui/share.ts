@@ -1,4 +1,4 @@
-// Task codes and sharing: #CODE opens a shared task, #plan opens the plan preview.
+// Task codes and sharing: #CODE opens a shared task, #plan opens the plan preview, #neu the list of new puzzles.
 import { S, T, P } from '../state';
 import { ID2CODE, CODE2IDX } from '../puzzles/codes';
 import { track } from '../analytics/goatcounter';
@@ -18,5 +18,6 @@ export function doShareTask(){track('share/task');const p=P(),code=ID2CODE[p.id]
 export function openCode(raw: unknown){const c=String(raw||'').toUpperCase().replace(/[^A-Z0-9]/g,'');const i=CODE2IDX[c];
   if(i==null){toast(T.codeNotFound);return false;} track('code/open/'+c); closeSheet(); openPuzzle(i,'shared'); return true;}
 export function checkHash(){let h='';try{h=decodeURIComponent(location.hash.slice(1));}catch(e){}
+  if(/^(neu|new|nouveau)$/i.test(h)){S.sub='new';showHome();try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}return;}
   if(h.toLowerCase()==='plan'){S.sub='plan';showHome();try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}return;}
   if(h&&CODE2IDX[h.toUpperCase()]!=null){openCode(h);try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}}}

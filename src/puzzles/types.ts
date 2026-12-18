@@ -65,12 +65,31 @@ export interface PlaceStep extends StepBase {
   bhY?: boolean;
 }
 
-export type Step = ShotStep | PlaceStep;
+/** Answer that points at a player (or at nothing, e.g. "let it go") instead of a landing spot. */
+export interface PickOption {
+  t: string;
+  g: Grade;
+  why: string;
+  /** the player this answer is about */
+  who?: PlayerKey;
+  /** where that player should stand instead (shown after answering) */
+  fix?: Pt;
+}
+
+/** "Find the mistake" and "who takes it?": tap a player or pick an answer. */
+export interface PickStep extends StepBase {
+  type: 'pick';
+  options: PickOption[];
+}
+
+export type Step = ShotStep | PlaceStep | PickStep;
 
 export interface Puzzle {
   id: string;
-  /** undefined = hand-written doubles, 's' = singles, 't' = generated training */
-  disc?: 'd' | 's' | 't';
+  /** undefined = hand-written doubles, 's' = singles, 'm' = mixed doubles, 't' = generated training */
+  disc?: 'd' | 's' | 'm' | 't';
+  /** batch the puzzle was added in (unset = original 287; these never enter the 55-day plan) */
+  v?: number;
   /** training category index into CATS */
   cat?: number;
   /** training set index 0–4 */

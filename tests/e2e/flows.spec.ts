@@ -1,7 +1,8 @@
 // Flows on the new build: every puzzle, code links, report, opt-out hashes, PWA.
 import { test, expect } from '@playwright/test';
-import { NEXT, openApp, settle, answer } from './helpers';
+import { NEXT, openApp, settle, answer, tapCourt } from './helpers';
 import { ID2CODE } from '../../src/puzzles/codes';
+import { NEW } from '../../src/puzzles/catalog';
 import { I18N } from '../../src/i18n/strings';
 
 const CODES = Object.values(ID2CODE) as string[];
@@ -125,4 +126,18 @@ test('PWA: manifest, icons and service worker', async ({ browser }) => {
   for (const i of m.icons) expect((await page.request.get(new URL(i.src, NEXT).href)).ok(), i.src).toBe(true);
   await expect.poll(() => page.evaluate(async () => !!(await navigator.serviceWorker.getRegistration())?.active), { timeout: 15_000 }).toBe(true);
   await ctx.close();
+});
+
+test('#neu lists the new puzzles; tapping a player answers a "find the mistake" puzzle', async ({ browser }) => {
+  const { page, errors } = await openApp(browser, NEXT, { hash: 'neu' });
+  await expect(page.locator('#home h3')).toHaveText(I18N.de.newT);
+  await expect(page.locator('[data-plan]')).toHaveCount(NEW.length);
+  await page.locator('[data-plan]', { hasText: 'Wer steht falsch? Angriff' }).click();
+  await settle(page);
+  await expect(page.locator('#panel .hint')).toHaveText(I18N.de.pickHint);
+  const y = NEW.find((p) => p.id === 'fm-attack')!.steps[0].players.Y!;
+  await tapCourt(page, y[0], y[1]);
+  await expect(page.locator('#panel .verdict .badge')).toContainText(I18N.de.grades[0]);
+  await expect(page.locator('#svg .tok.ideal')).toHaveCount(1);
+  expect(errors).toEqual([]);
 });

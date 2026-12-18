@@ -1,0 +1,642 @@
+{
+ "mx-front": {
+  "theme": "Mixte",
+  "title": "Devant en mixte",
+  "lesson": "Mixte : le joueur avant reste au filet, le joueur arrière couvre toute la largeur au fond.",
+  "steps": [
+   {
+    "q": "Mixte : tu joues devant, ton partenaire smashe le long de la ligne depuis le fond. Touche l’endroit où tu te places au filet.",
+    "why": {
+     "best": "Sur la ligne de service court, légèrement du côté du smash. De là, tu interceptes les blocs le long de la ligne au filet et tu atteins quand même les volants au centre. Ton partenaire couvre toute la largeur au fond.",
+     "good": "Presque. Reste plus près de la ligne de service court et légèrement du côté du smash."
+    }
+   }
+  ]
+ },
+ "mx-return": {
+  "theme": "Mixte",
+  "title": "Retour en mixte",
+  "lesson": "En mixte, évite les lobs. Une poussette ou un contre-amorti garde le volant bas.",
+  "steps": [
+   {
+    "q": "Mixte : A sert court sur toi. Tu prends le volant juste au-dessus de la bande. Que joues-tu ?",
+    "opts": [
+     [
+      "Poussette sur le côté du milieu de terrain",
+      "Une poussette sur le côté, à côté du joueur avant, oblige le joueur arrière à avancer et à jouer bas. Ensuite, c’est vous qui attaquez."
+     ],
+     [
+      "Contre-amorti serré",
+      "Bien s’il est vraiment serré. Mais le joueur avant est juste au filet et peut facilement le renvoyer."
+     ],
+     [
+      "Drive sur le joueur arrière",
+      "Le joueur arrière attend exactement ça et attaque fort ce volant à plat."
+     ],
+     [
+      "Lob haut au fond",
+      "En mixte, un lob est presque toujours un cadeau : le joueur arrière smashe, et vous n’êtes pas prêts à défendre puisque tu es devant."
+     ]
+    ]
+   }
+  ]
+ },
+ "mx-back": {
+  "theme": "Mixte",
+  "title": "Au fond en mixte",
+  "lesson": "Au fond en mixte : frappe vers le bas, de préférence au centre. Jouer haut, c’est défendre.",
+  "steps": [
+   {
+    "q": "Mixte : tu joues au fond, ton partenaire devant. L’adversaire joue un volant mi-haut dans ton milieu de terrain. Que joues-tu ?",
+    "opts": [
+     [
+      "Demi-smash au centre",
+      "Vers le bas et au centre : le joueur avant ne peut pas intercepter, le joueur arrière doit jouer par en dessous. Ton partenaire reste devant pour le volant suivant."
+     ],
+     [
+      "Amorti juste derrière le filet",
+      "Garde le volant bas. Mais le joueur avant est tout près et peut le renvoyer serré."
+     ],
+     [
+      "Smash fort sur la ligne de côté",
+      "Beaucoup de risque pour peu de gain : près de la ligne, le volant sort souvent, et un bloc croisé te fait courir."
+     ],
+     [
+      "Dégagé au fond",
+      "Tu donnes l’attaque. En mixte, ton partenaire devant doit alors défendre contre un smash."
+     ]
+    ]
+   }
+  ]
+ },
+ "mx-cover": {
+  "theme": "Mixte",
+  "title": "Toute la largeur",
+  "lesson": "En mixte, le joueur arrière couvre seul toute la largeur : retour au centre après chaque frappe.",
+  "steps": [
+   {
+    "q": "Mixte : tu joues au fond et tu viens de jouer un amorti le long de la ligne. Touche l’endroit où tu vas maintenant.",
+    "why": {
+     "best": "Retour au centre du fond de terrain, un peu devant la ligne de service long. De là, tu atteins les lobs dans les deux coins. Ton partenaire reste devant et prend tout au filet.",
+     "good": "Presque. Va plus au centre pour que les deux coins du fond soient à la même distance."
+    }
+   }
+  ]
+ },
+ "s2-late-net": {
+  "theme": "Simple",
+  "title": "En retard au filet",
+  "lesson": "En retard et bas au filet : lobe haut et loin pour gagner du temps.",
+  "steps": [
+   {
+    "q": "Simple : l’adversaire joue un amorti. Tu arrives en retard, le volant est déjà bien sous la bande. Que joues-tu ?",
+    "opts": [
+     [
+      "Lob haut au fond du coin",
+      "Tu es en retard et le volant est bas. Un lob haut et profond te donne le temps de revenir au centre."
+     ],
+     [
+      "Contre-amorti serré",
+      "Bien s’il est vraiment serré. Comme tu es en retard, il monte souvent trop haut et l’adversaire le tue."
+     ],
+     [
+      "Contre-amorti croisé",
+      "Le long trajet le long du filet donne du temps à l’adversaire, et un croisé imprécis arrive haut."
+     ],
+     [
+      "Poussette à plat au milieu",
+      "D’aussi bas, tu ne peux pas pousser vers le bas. Le volant monte et arrive juste devant l’adversaire au centre : un smash facile."
+     ]
+    ]
+   }
+  ]
+ },
+ "s2-return-high": {
+  "theme": "Simple",
+  "title": "Retour d’un service haut",
+  "lesson": "Tout au fond en simple, le smash est faible. Un amorti ou un dégagé dans les coins sort l’adversaire du centre.",
+  "steps": [
+   {
+    "q": "Simple : l’adversaire sert haut et profond au centre. Tu es bien placé sous le volant au fond. Que joues-tu ?",
+    "opts": [
+     [
+      "Amorti plongeant dans un coin avant",
+      "L’adversaire est au centre. Un amorti plongeant dans le coin l’oblige à avancer et à jouer par en dessous."
+     ],
+     [
+      "Dégagé profond dans un coin",
+      "Solide : il doit reculer loin. Mais le volant haut lui laisse du temps."
+     ],
+     [
+      "Smash depuis le fond",
+      "Tout au fond, le smash est lent. L’adversaire est prêt, bloque court, et tu es loin du filet."
+     ],
+     [
+      "Dégagé court au centre",
+      "Un volant haut et court au centre, c’est exactement ce que l’adversaire attend : il smashe."
+     ]
+    ]
+   }
+  ]
+ },
+ "s2-open-corner": {
+  "theme": "Simple",
+  "title": "Le coin ouvert",
+  "lesson": "Quand l’adversaire est au fond d’un coin : attaque, loin de lui.",
+  "steps": [
+   {
+    "q": "Simple : ton dégagé a repoussé l’adversaire au fond du coin. Son retour arrive haut dans ton milieu de terrain. Que joues-tu ?",
+    "opts": [
+     [
+      "Smash plongeant côté libre",
+      "L’adversaire est au fond de l’autre coin. Un smash plongeant loin de lui est presque impossible à atteindre."
+     ],
+     [
+      "Amorti dans le coin avant libre",
+      "Fort aussi : du coin arrière au coin avant opposé, c’est le plus long trajet du terrain. Mais le smash est plus rapide."
+     ],
+     [
+      "Dégagé dans l’autre coin",
+      "Il doit courir, mais le volant haut lui laisse du temps. Avec une telle occasion, tu gâches l’attaque."
+     ],
+     [
+      "Dégagé vers l’adversaire",
+      "Tu joues exactement là où il est déjà et tu lui laisses le temps de se replacer."
+     ]
+    ]
+   }
+  ]
+ },
+ "s2-cross-base": {
+  "theme": "Simple",
+  "title": "Après le lob croisé",
+  "lesson": "La position de base n’est pas un point fixe : décale-toi vers le côté d’où viennent les frappes rapides le long de la ligne.",
+  "steps": [
+   {
+    "q": "Simple : tu lobes croisé dans le coin du fond. Touche l’endroit où tu vas maintenant.",
+    "why": {
+     "best": "Au centre, mais légèrement du côté où se trouve maintenant l’adversaire. Ses frappes le long de la ligne sont plus courtes et plus rapides : c’est elles que tu dois atteindre en premier. Pour les croisés, tu as plus de temps.",
+     "good": "Presque. Décale-toi un peu plus du côté de l’adversaire : les frappes le long de la ligne arrivent plus vite."
+    }
+   }
+  ]
+ },
+ "dc-hold-flick": {
+  "theme": "Feinte & rythme",
+  "title": "Tenir et flick",
+  "lesson": "La feinte marche contre les adversaires qui anticipent : tiens ta raquette un instant, puis décide.",
+  "steps": [
+   {
+    "q": "A se précipite au filet à chacun de tes contre-amortis. Le volant arrive juste sous la bande. Que joues-tu ?",
+    "opts": [
+     [
+      "Tenir, puis flick par-dessus A",
+      "A vient au filet à chaque fois. Si tu tiens ta raquette un instant puis flickes, il est déjà lancé : le volant passe au-dessus de lui dans le coin libre."
+     ],
+     [
+      "Contre-amorti serré",
+      "Solide, mais A attend exactement ça et il est déjà là."
+     ],
+     [
+      "Poussette sur A",
+      "A est devant et le renvoie aussitôt en bloc."
+     ],
+     [
+      "Lob haut sans feinte",
+      "Vous donnez l’attaque sans que l’adversaire ait été sous pression."
+     ]
+    ]
+   }
+  ]
+ },
+ "dc-slow-drop": {
+  "theme": "Feinte & rythme",
+  "title": "Lent plutôt que rapide",
+  "lesson": "Change de rythme : contre une défense reculée, un amorti lent est souvent plus dangereux qu’un smash de plus.",
+  "steps": [
+   {
+    "q": "Les deux adversaires défendent au fond et sont prêts. Tu reçois un volant haut au centre. Que joues-tu ?",
+    "opts": [
+     [
+      "Amorti lent au centre devant le filet",
+      "Les deux adversaires sont au fond et attendent le smash. Un amorti lent au centre les oblige à avancer et à jouer par en dessous. Ton partenaire devant attend déjà."
+     ],
+     [
+      "Smash au centre",
+      "Pas faux, mais contre une défense reculée et prête, le smash revient souvent vite."
+     ],
+     [
+      "Smash sur la ligne de côté",
+      "Beaucoup de risque : depuis le centre, la ligne est loin et la défense est prête."
+     ],
+     [
+      "Dégagé",
+      "Vous rendez l’attaque alors que vous l’aviez."
+     ]
+    ]
+   }
+  ]
+ },
+ "sv-flick": {
+  "theme": "Service",
+  "title": "Le service flick",
+  "lesson": "Le service flick est une surprise, pas un réflexe : utilise-le quand le receveur est trop avancé.",
+  "steps": [
+   {
+    "q": "Tu sers. A est collé à la ligne et attaque chaque service court. Que joues-tu ?",
+    "opts": [
+     [
+      "Service flick par-dessus A",
+      "A est tout devant et veut attaquer chaque service court. Un flick par-dessus le prend à contre-pied."
+     ],
+     [
+      "Service court au T",
+      "Le service de base. Mais contre un adversaire aussi avancé, il est souvent attaqué."
+     ],
+     [
+      "Service court sur la ligne de côté",
+      "Le trajet est plus long, le volant arrive plus lentement, et A a un meilleur angle."
+     ],
+     [
+      "Service haut comme en simple",
+      "En double, la ligne de service long est plus avancée. Haut et profond, le volant sort, et plus court, il se fait smasher."
+     ]
+    ]
+   }
+  ]
+ },
+ "sv-after-flick": {
+  "theme": "Service",
+  "title": "Après le service flick",
+  "lesson": "Le service flick est un lob : ensuite, vous défendez côte à côte.",
+  "steps": [
+   {
+    "q": "Tu as joué un service flick, A recule et va smasher. Touche l’endroit où vous vous placez tous les deux.",
+    "why": {
+     "best": "Après le flick, vous défendez côte à côte : ton partenaire en face du volant, toi en croisé près de la ligne médiane. Si tu restes devant, le smash au centre est libre.",
+     "good": "Presque. Le défenseur en ligne est face au volant, le défenseur croisé près de la ligne médiane."
+    }
+   }
+  ]
+ },
+ "eg-kill": {
+  "theme": "Points décisifs",
+  "title": "À 20 partout",
+  "lesson": "Quand le score est serré : pression oui, risque non. Vise le centre, pas la ligne.",
+  "steps": [
+   {
+    "q": "C’est 20 partout. L’adversaire joue une poussette qui passe juste au-dessus de la bande. Tu es devant. Que joues-tu ?",
+    "opts": [
+     [
+      "Vers le bas au centre",
+      "Le volant est au-dessus de la bande, donc vers le bas. Au centre, tu as le plus de marge jusqu’aux lignes. À 20 partout, la sécurité compte."
+     ],
+     [
+      "Contre-amorti serré",
+      "Sûr, mais tu laisses passer l’occasion de marquer."
+     ],
+     [
+      "Kill sur la ligne de côté",
+      "Ce coup gagne souvent, mais à 20 partout, le risque de faute est trop grand."
+     ],
+     [
+      "Lob au fond",
+      "Tu avais le volant au-dessus de la bande et tu donnes l’attaque à l’adversaire."
+     ]
+    ]
+   }
+  ]
+ },
+ "eg-serve": {
+  "theme": "Points décisifs",
+  "title": "Servir sur balle de match",
+  "lesson": "Sur les points importants : ton service le plus sûr, pas d’expériences.",
+  "steps": [
+   {
+    "q": "Balle de match pour vous, tu sers. A est placé normalement à la ligne. Que joues-tu ?",
+    "opts": [
+     [
+      "Service court au T",
+      "Ton service le plus sûr. Sur balle de match, tu veux jouer l’échange, pas risquer le service."
+     ],
+     [
+      "Service court sur la ligne de côté",
+      "Ça passe, mais le trajet est plus long et A a plus d’angle."
+     ],
+     [
+      "Service flick",
+      "Ça peut surprendre, mais A n’est pas trop avancé. Sous pression, le flick est souvent trop court et se fait smasher."
+     ],
+     [
+      "Service rapide et à plat",
+      "À plat et rapide, le volant monte trop et A le frappe aussitôt vers le bas."
+     ]
+    ]
+   }
+  ]
+ },
+ "rl-defend": {
+  "theme": "Échanges",
+  "title": "De la défense au bloc",
+  "lesson": "Défense : d’abord bien se placer, puis bloquer le smash loin du joueur au filet.",
+  "steps": [
+   {
+    "q": "Tu lobes le long de la ligne dans le coin du fond. B y court et va smasher. Touche l’endroit où vous vous placez tous les deux.",
+    "why": {
+     "best": "Défendre côte à côte : tu es face au volant, ton partenaire en croisé près de la ligne médiane. Vous couvrez ainsi le smash le long de la ligne et le volant au centre.",
+     "good": "Presque. Le défenseur en ligne est face au volant, le défenseur croisé près de la ligne médiane."
+    }
+   },
+   {
+    "q": "B smashe le long de la ligne sur toi. A est devant, face au smasheur. Que joues-tu ?",
+    "opts": [
+     [
+      "Bloc croisé au filet",
+      "A est devant le smasheur. Un bloc croisé au filet s’éloigne de lui, et B est trop loin au fond."
+     ],
+     [
+      "Drive croisé à plat",
+      "Peut casser l’attaque, mais demande un bon timing contre un smash puissant."
+     ],
+     [
+      "Bloc le long de la ligne",
+      "A est devant le smasheur et attend exactement ce volant."
+     ],
+     [
+      "Mi-haut au centre",
+      "Un volant mi-haut au centre est un cadeau pour A."
+     ]
+    ]
+   }
+  ]
+ },
+ "rl-attack": {
+  "theme": "Échanges",
+  "title": "Finir l’attaque",
+  "lesson": "L’attaque est une chaîne : smash, avancer, frapper de nouveau vers le bas, jusqu’au point.",
+  "steps": [
+   {
+    "q": "L’adversaire lobe court au milieu du terrain. Tu es bien placé dessous. Que joues-tu ?",
+    "opts": [
+     [
+      "Smash plongeant au centre",
+      "Plongeant et au centre : les deux défenseurs hésitent, et il y a peu d’angle pour le retour."
+     ],
+     [
+      "Smash sur le corps de B",
+      "Fort aussi, les smashs au corps sont durs à défendre. Mais le centre laisse encore moins d’angle."
+     ],
+     [
+      "Amorti au filet",
+      "D’une si bonne position, tu perds de la pression. L’amorti est meilleur quand les adversaires sont au fond."
+     ],
+     [
+      "Dégagé au fond",
+      "Tu donnes l’attaque."
+     ]
+    ]
+   },
+   {
+    "q": "Ton smash revient en bloc court, ton partenaire le prend au filet. Touche l’endroit où tu vas.",
+    "why": {
+     "best": "Après le smash, avance au milieu du terrain, au centre derrière ton partenaire. Si un volant mi-haut revient, tu peux attaquer de nouveau tout de suite.",
+     "good": "Presque. Reste au centre derrière ton partenaire, au milieu du terrain."
+    }
+   },
+   {
+    "q": "A pousse à plat dans ton milieu de terrain, le volant est au-dessus de la hauteur du filet. Que joues-tu ?",
+    "opts": [
+     [
+      "Vers le bas entre les deux",
+      "Au-dessus du filet, on frappe vers le bas. Entre les deux adversaires, pour qu’ils hésitent."
+     ],
+     [
+      "Drive sur le corps de A",
+      "A est près du filet, un volant fort au corps est dur à bloquer. Mais le centre est plus sûr."
+     ],
+     [
+      "Amorti croisé au filet",
+      "Casse le rythme alors que vous attaquez."
+     ],
+     [
+      "Lob au fond",
+      "Vous passez en défense sans raison."
+     ]
+    ]
+   }
+  ]
+ },
+ "rl-serve": {
+  "theme": "Échanges",
+  "title": "Du service à l’échange",
+  "lesson": "Après le service : le serveur devant, le partenaire au fond. Ce qui passe au-dessus du filet est pour le joueur avant.",
+  "steps": [
+   {
+    "q": "Tu as servi court. A pousse le volant sur le côté au milieu du terrain. Qui le prend ?",
+    "opts": [
+     [
+      "Partenaire",
+      "Le serveur reste devant et couvre le filet. La poussette au milieu est pour le partenaire au fond, qui avance."
+     ],
+     [
+      "Toi",
+      "Tu peux l’atteindre, mais le filet est alors vide et ton partenaire est derrière toi, dans ton chemin."
+     ],
+     [
+      "Le laisser, il sort",
+      "La poussette tombe nettement dedans, juste derrière la ligne de service court."
+     ]
+    ]
+   },
+   {
+    "q": "L’adversaire joue le volant mi-haut au centre. Tu es devant. Que joues-tu ?",
+    "opts": [
+     [
+      "Intercepter et frapper vers le bas",
+      "Au filet, tu interceptes tout ce qui passe au-dessus de la bande. Vers le bas, au centre."
+     ],
+     [
+      "Intercepter, court derrière le filet",
+      "Bien, ça garde le volant bas. Mais frapper vers le bas est plus fort."
+     ],
+     [
+      "Poussette douce croisée au milieu",
+      "Pas faux, mais trop doux : le volant était assez haut pour attaquer."
+     ],
+     [
+      "Lob au fond",
+      "Tu avais le volant au-dessus de la bande et tu donnes l’attaque."
+     ]
+    ]
+   }
+  ]
+ },
+ "fm-attack": {
+  "theme": "Trouver l’erreur",
+  "title": "Qui est mal placé ? Attaque",
+  "lesson": "Attaque : un devant, un au fond. Défense : côte à côte.",
+  "steps": [
+   {
+    "q": "Ton partenaire smashe depuis le coin du fond. Lequel de vous deux est mal placé ?",
+    "opts": [
+     [
+      "Toi",
+      "En attaque, le deuxième joueur doit être devant, face au smasheur et un peu vers le centre. Côte à côte au fond, c’est une position de défense : les blocs courts tombent libres."
+     ],
+     [
+      "Partenaire",
+      "Ton partenaire est bien placé : il smashe depuis le coin où le volant est arrivé."
+     ],
+     [
+      "Les deux sont bien placés",
+      "Côte à côte, c’est la défense. Quand vous smashez, un joueur est devant."
+     ]
+    ]
+   }
+  ]
+ },
+ "fm-defend": {
+  "theme": "Trouver l’erreur",
+  "title": "Qui est mal placé ? Défense",
+  "lesson": "Après un lob : côte à côte. Le défenseur croisé se place près de la ligne médiane.",
+  "steps": [
+   {
+    "q": "Vous avez lobé, B va smasher. Qui est mal placé ?",
+    "opts": [
+     [
+      "Toi",
+      "Tu es bien placé : face au volant, en défense."
+     ],
+     [
+      "Partenaire",
+      "Après un lob, vous défendez côte à côte. Au filet, ton partenaire n’a pas le temps contre le smash, et le centre au fond est ouvert."
+     ],
+     [
+      "Les deux sont bien placés",
+      "Un devant, un au fond, c’est l’attaque. Contre un smash, vous êtes côte à côte."
+     ]
+    ]
+   }
+  ]
+ },
+ "fm-receive": {
+  "theme": "Trouver l’erreur",
+  "title": "Qui est mal placé ? Retour",
+  "lesson": "Au retour : le receveur devant, le partenaire derrière, prêt pour le volant suivant.",
+  "steps": [
+   {
+    "q": "A sert sur ton partenaire. Qui est mal placé ?",
+    "opts": [
+     [
+      "Toi",
+      "Le partenaire du receveur se place plus en arrière. Si vous êtes tous les deux devant, toute la moitié arrière est ouverte après le retour."
+     ],
+     [
+      "Partenaire",
+      "Ton partenaire est bien placé : près de la ligne de service court pour attaquer les services courts."
+     ],
+     [
+      "Les deux sont bien placés",
+      "Deux joueurs alignés tout devant laissent tout le fond ouvert."
+     ]
+    ]
+   }
+  ]
+ },
+ "fm-gap": {
+  "theme": "Trouver l’erreur",
+  "title": "Où est le trou ?",
+  "lesson": "Lis la défense : si le défenseur croisé est trop écarté, smashe au centre.",
+  "steps": [
+   {
+    "q": "Tu vas smasher depuis le coin du fond. Quel adversaire est mal placé ?",
+    "opts": [
+     [
+      "A",
+      "A est bien placé : face au volant, prêt pour le smash le long de la ligne."
+     ],
+     [
+      "B",
+      "Le défenseur croisé doit être près de la ligne médiane. B est sur la ligne de côté : le smash au centre est libre."
+     ],
+     [
+      "Les deux sont bien placés",
+      "Regarde l’espace entre A et B : il y a beaucoup de place au centre."
+     ]
+    ]
+   }
+  ]
+ },
+ "cl-block": {
+  "theme": "Annonces",
+  "title": "Qui prend le bloc ?",
+  "lesson": "Ce qui tombe au filet devant le joueur avant est pour lui. Le joueur arrière reste au fond.",
+  "steps": [
+   {
+    "q": "Tu smashes, ton partenaire est devant. L’adversaire bloque court derrière le filet. Qui prend le volant ?",
+    "opts": [
+     [
+      "Partenaire",
+      "Le bloc tombe juste devant ton partenaire. Il le prend, tu restes au fond et couvres la largeur."
+     ],
+     [
+      "Toi",
+      "Tu arrives trop tard et tu fonces dans ton partenaire. Tout le fond est alors ouvert."
+     ],
+     [
+      "Le laisser, il va dans le filet",
+      "Le bloc passe le filet et tombe dans le terrain."
+     ]
+    ]
+   }
+  ]
+ },
+ "cl-middle": {
+  "theme": "Annonces",
+  "title": "Smash au centre",
+  "lesson": "Smash au centre : le défenseur croisé le prend. C’est pour ça qu’il se place près de la ligne médiane.",
+  "steps": [
+   {
+    "q": "Vous défendez côte à côte. B smashe depuis le coin au centre entre vous. Qui le prend ?",
+    "opts": [
+     [
+      "Toi",
+      "Tu es le défenseur croisé, près de la ligne médiane : le volant au centre est pour toi. Ton partenaire couvre le côté le long de la ligne."
+     ],
+     [
+      "Partenaire",
+      "Ton partenaire couvre le smash le long de la ligne de son côté. Si vous y allez tous les deux, vous vous gênez ou personne ne frappe."
+     ],
+     [
+      "Le laisser, il sort",
+      "Le smash tombe au milieu du terrain."
+     ]
+    ]
+   }
+  ]
+ },
+ "cl-out": {
+  "theme": "Annonces",
+  "title": "Frapper ou laisser ?",
+  "lesson": "Un volant à plat qui passe à côté de ton épaule vers la ligne de côté sort souvent. Laisse-le et annonce « faute ».",
+  "steps": [
+   {
+    "q": "A joue un drive fort et à plat à côté de ton épaule vers la ligne de côté. Que faites-vous ?",
+    "opts": [
+     [
+      "Le laisser, il sort",
+      "Le drive est visé trop large et ne monte plus. Laisse-le : il tombe à côté de la ligne de côté."
+     ],
+     [
+      "Toi",
+      "Tu sauves un volant qui serait sorti, et tu le renvoies d’une mauvaise position."
+     ],
+     [
+      "Partenaire",
+      "Ton partenaire est de l’autre côté et ne peut pas l’atteindre."
+     ]
+    ]
+   }
+  ]
+ }
+}
