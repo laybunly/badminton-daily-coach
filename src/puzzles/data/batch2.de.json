@@ -1,0 +1,1986 @@
+[
+ {
+  "id": "mx-front",
+  "disc": "m",
+  "v": 2,
+  "theme": "Mixed",
+  "title": "Vorne im Mixed",
+  "rating": 1000,
+  "lesson": "Mixed: Der Vorderspieler bleibt vorne und deckt das Netz, der Hinterspieler deckt hinten die ganze Breite.",
+  "steps": [
+   {
+    "type": "place",
+    "who": "Y",
+    "players": {
+     "Y": [
+      300,
+      900
+     ],
+     "P": [
+      430,
+      1210
+     ],
+     "A": [
+      190,
+      320
+     ],
+     "B": [
+      440,
+      320
+     ]
+    },
+    "shuttle": {
+     "from": [
+      430,
+      1210,
+      270
+     ],
+     "to": [
+      440,
+      330,
+      80
+     ],
+     "peak": 270
+    },
+    "q": "Mixed: Du spielst vorne, dein Partner smasht gerade aus der hinteren Ecke. Tippe, wo du am Netz stehst.",
+    "best": [
+     350,
+     840
+    ],
+    "rBest": 60,
+    "rGood": 115,
+    "why": {
+     "best": "An der vorderen Aufschlaglinie, leicht zur Seite des Smashs. So fängst du gerade Blocks am Netz ab und erreichst trotzdem Bälle durch die Mitte. Dein Partner deckt hinten die ganze Breite.",
+     "good": "Fast. Bleib näher an der vorderen Aufschlaglinie und leicht zur Seite des Smashs."
+    }
+   }
+  ]
+ },
+ {
+  "id": "mx-return",
+  "disc": "m",
+  "v": 2,
+  "theme": "Mixed",
+  "title": "Return im Mixed",
+  "rating": 1100,
+  "lesson": "Im Mixed vermeidest du Lifts. Push oder Netzdrop halten den Ball unten.",
+  "steps": [
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      400,
+      900
+     ],
+     "P": [
+      300,
+      1150
+     ],
+     "A": [
+      250,
+      445
+     ],
+     "B": [
+      300,
+      210
+     ]
+    },
+    "shuttle": {
+     "from": [
+      250,
+      440,
+      110
+     ],
+     "to": [
+      395,
+      860,
+      150
+     ],
+     "peak": 170
+    },
+    "q": "Mixed: A schlägt kurz auf dich auf. Du erwischst den Ball knapp über der Netzkante. Was spielst du?",
+    "options": [
+     {
+      "t": "Push seitlich ins Mittelfeld",
+      "d": [
+       520,
+       320
+      ],
+      "g": "best",
+      "why": "Der Push an der Seite am Vorderspieler vorbei zwingt den Hinterspieler nach vorne und nach unten. Dann greift ihr an."
+     },
+     {
+      "t": "Enger Netzdrop",
+      "d": [
+       330,
+       600
+      ],
+      "g": "good",
+      "why": "Gut, wenn er wirklich eng ist. Der Vorderspieler steht aber direkt am Netz und kann ihn leicht zurückspielen."
+     },
+     {
+      "t": "Drive auf den Hinterspieler",
+      "d": [
+       300,
+       220
+      ],
+      "g": "inacc",
+      "why": "Der Hinterspieler wartet genau darauf und greift den flachen Ball hart an."
+     },
+     {
+      "t": "Hoher Lift nach hinten",
+      "d": [
+       300,
+       90
+      ],
+      "g": "mistake",
+      "why": "Im Mixed ist ein Lift fast immer ein Geschenk: Der Hinterspieler smasht, und ihr steht nicht zur Abwehr bereit, weil du vorne bist."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mx-back",
+  "disc": "m",
+  "v": 2,
+  "theme": "Mixed",
+  "title": "Hinten im Mixed",
+  "rating": 1150,
+  "lesson": "Hinten im Mixed: steil nach unten, am liebsten in die Mitte. Hoch spielen heißt verteidigen.",
+  "steps": [
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      330,
+      1180
+     ],
+     "P": [
+      300,
+      830
+     ],
+     "A": [
+      310,
+      520
+     ],
+     "B": [
+      200,
+      230
+     ]
+    },
+    "shuttle": {
+     "from": [
+      200,
+      240,
+      140
+     ],
+     "to": [
+      430,
+      1050,
+      230
+     ],
+     "peak": 260
+    },
+    "q": "Mixed: Du spielst hinten, dein Partner vorne. Der Gegner spielt einen halbhohen Ball in dein Mittelfeld. Was spielst du?",
+    "options": [
+     {
+      "t": "Halbsmash in die Mitte",
+      "d": [
+       320,
+       360
+      ],
+      "g": "best",
+      "why": "Steil nach unten und in die Mitte: Der Vorderspieler kann nicht abfangen, der Hinterspieler muss von unten spielen. Dein Partner bleibt vorne für den nächsten Ball."
+     },
+     {
+      "t": "Drop knapp hinters Netz",
+      "d": [
+       470,
+       560
+      ],
+      "g": "good",
+      "why": "Hält den Ball unten. Der Vorderspieler steht aber nah dran und kann ihn eng zurückspielen."
+     },
+     {
+      "t": "Harter Smash an die Seitenlinie",
+      "d": [
+       30,
+       250
+      ],
+      "g": "inacc",
+      "why": "Viel Risiko für wenig Gewinn: Knapp an der Linie gehen Bälle oft aus, und ein Block cross bringt dich ins Laufen."
+     },
+     {
+      "t": "Clear nach hinten",
+      "d": [
+       300,
+       80
+      ],
+      "g": "mistake",
+      "why": "Du gibst den Angriff ab. Im Mixed muss dein Partner vorne dann gegen einen Smash verteidigen."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mx-cover",
+  "disc": "m",
+  "v": 2,
+  "theme": "Mixed",
+  "title": "Die ganze Breite",
+  "rating": 1250,
+  "lesson": "Der Hinterspieler im Mixed deckt allein die ganze Breite: nach jedem Schlag zurück in die Mitte.",
+  "steps": [
+   {
+    "type": "place",
+    "who": "Y",
+    "players": {
+     "Y": [
+      430,
+      1200
+     ],
+     "P": [
+      300,
+      830
+     ],
+     "A": [
+      320,
+      500
+     ],
+     "B": [
+      200,
+      250
+     ]
+    },
+    "shuttle": {
+     "from": [
+      430,
+      1200,
+      250
+     ],
+     "to": [
+      440,
+      560,
+      120
+     ],
+     "peak": 300
+    },
+    "q": "Mixed: Du spielst hinten und hast einen Drop gerade ans Netz gespielt. Tippe, wohin du jetzt gehst.",
+    "best": [
+     320,
+     1070
+    ],
+    "rBest": 70,
+    "rGood": 130,
+    "why": {
+     "best": "Zurück in die Mitte des Hinterfelds, etwas vor der hinteren Aufschlaglinie. Von dort erreichst du Lifts in beide Ecken. Dein Partner bleibt vorne und nimmt alles am Netz.",
+     "good": "Fast. Geh mehr in die Mitte, damit beide hinteren Ecken gleich weit entfernt sind."
+    }
+   }
+  ]
+ },
+ {
+  "id": "s2-late-net",
+  "disc": "s",
+  "v": 2,
+  "theme": "Einzel",
+  "title": "Spät am Netz",
+  "rating": 1000,
+  "lesson": "Spät und tief am Netz: hoch und weit liften, um Zeit zu gewinnen.",
+  "steps": [
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      360,
+      790
+     ],
+     "A": [
+      300,
+      340
+     ]
+    },
+    "shuttle": {
+     "from": [
+      300,
+      350,
+      180
+     ],
+     "to": [
+      360,
+      720,
+      50
+     ],
+     "peak": 210
+    },
+    "q": "Einzel: Der Gegner spielt einen Drop. Du kommst spät, der Ball ist schon tief unter der Netzkante. Was spielst du?",
+    "options": [
+     {
+      "t": "Hoher Lift tief in die Ecke",
+      "d": [
+       520,
+       90
+      ],
+      "g": "best",
+      "why": "Du bist spät und der Ball ist tief. Ein hoher, tiefer Lift gibt dir Zeit, zurück zur Mitte zu kommen."
+     },
+     {
+      "t": "Enger Netzdrop zurück",
+      "d": [
+       380,
+       620
+      ],
+      "g": "good",
+      "why": "Gut, wenn er wirklich eng wird. Weil du spät bist, wird er aber oft zu hoch, und der Gegner tötet ihn."
+     },
+     {
+      "t": "Cross-Netzdrop",
+      "d": [
+       90,
+       620
+      ],
+      "g": "inacc",
+      "why": "Der lange Weg am Netz entlang gibt dem Gegner Zeit, und ein ungenauer Cross kommt hoch an."
+     },
+     {
+      "t": "Flacher Push ins Mittelfeld",
+      "d": [
+       300,
+       330
+      ],
+      "g": "mistake",
+      "why": "Von so tief kannst du nicht nach unten pushen. Der Ball steigt und landet genau vor dem Gegner in der Mitte: ein leichter Smash."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s2-return-high",
+  "disc": "s",
+  "v": 2,
+  "theme": "Einzel",
+  "title": "Return auf den hohen Aufschlag",
+  "rating": 1100,
+  "lesson": "Ganz hinten im Einzel ist der Smash schwach. Drop oder Clear in die Ecken bringen den Gegner aus der Mitte.",
+  "steps": [
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      300,
+      1260
+     ],
+     "A": [
+      300,
+      300
+     ]
+    },
+    "shuttle": {
+     "from": [
+      280,
+      420,
+      110
+     ],
+     "to": [
+      300,
+      1270,
+      250
+     ],
+     "peak": 700
+    },
+    "q": "Einzel: Der Gegner schlägt hoch und tief in die Mitte auf. Du stehst gut unter dem Ball an der Grundlinie. Was spielst du?",
+    "options": [
+     {
+      "t": "Steiler Drop in eine vordere Ecke",
+      "d": [
+       520,
+       560
+      ],
+      "g": "best",
+      "why": "Der Gegner steht in der Mitte. Ein steiler Drop in die Ecke zwingt ihn nach vorne und von unten zu spielen."
+     },
+     {
+      "t": "Clear tief in eine Ecke",
+      "d": [
+       80,
+       90
+      ],
+      "g": "good",
+      "why": "Solide: Er muss weit nach hinten. Aber der hohe Ball gibt ihm Zeit."
+     },
+     {
+      "t": "Smash von der Grundlinie",
+      "d": [
+       400,
+       330
+      ],
+      "g": "inacc",
+      "why": "Aus ganz hinten ist der Smash langsam. Der Gegner steht bereit, blockt kurz, und du bist weit weg vom Netz."
+     },
+     {
+      "t": "Kurzer Clear in die Mitte",
+      "d": [
+       300,
+       330
+      ],
+      "g": "mistake",
+      "why": "Ein kurzer, hoher Ball in die Mitte ist genau das, worauf der Gegner wartet: Er smasht."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s2-open-corner",
+  "disc": "s",
+  "v": 2,
+  "theme": "Einzel",
+  "title": "Die offene Ecke",
+  "rating": 1150,
+  "lesson": "Steht der Gegner tief in einer Ecke: angreifen, und zwar weg von ihm.",
+  "steps": [
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      300,
+      1060
+     ],
+     "A": [
+      130,
+      150
+     ]
+    },
+    "shuttle": {
+     "from": [
+      130,
+      130,
+      240
+     ],
+     "to": [
+      310,
+      1000,
+      260
+     ],
+     "peak": 650
+    },
+    "q": "Einzel: Dein Clear hat den Gegner tief in die Ecke getrieben. Sein Return kommt hoch in dein Mittelfeld. Was spielst du?",
+    "options": [
+     {
+      "t": "Steiler Smash in die freie Seite",
+      "d": [
+       520,
+       430
+      ],
+      "g": "best",
+      "why": "Der Gegner steht tief in der anderen Ecke. Ein steiler Smash weg von ihm ist kaum zu erreichen."
+     },
+     {
+      "t": "Drop in die freie vordere Ecke",
+      "d": [
+       540,
+       560
+      ],
+      "g": "good",
+      "why": "Auch stark: Der Weg von hinten links nach vorne rechts ist der längste im Feld. Der Smash ist aber schneller."
+     },
+     {
+      "t": "Clear in die andere Ecke",
+      "d": [
+       520,
+       90
+      ],
+      "g": "inacc",
+      "why": "Er muss laufen, aber der hohe Ball gibt ihm Zeit. Bei so einer Chance verschenkst du den Angriff."
+     },
+     {
+      "t": "Clear zurück zum Gegner",
+      "d": [
+       130,
+       110
+      ],
+      "g": "mistake",
+      "why": "Du spielst genau dorthin, wo er schon steht, und gibst ihm Zeit, sich zu erholen."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "s2-cross-base",
+  "disc": "s",
+  "v": 2,
+  "theme": "Einzel",
+  "title": "Nach dem Cross-Lift",
+  "rating": 1200,
+  "lesson": "Die Grundposition ist keine feste Stelle: Verschieb dich zur Seite, von der die schnellen geraden Bälle kommen.",
+  "steps": [
+   {
+    "type": "place",
+    "who": "Y",
+    "players": {
+     "Y": [
+      480,
+      820
+     ],
+     "A": [
+      320,
+      450
+     ]
+    },
+    "shuttle": {
+     "from": [
+      480,
+      760,
+      60
+     ],
+     "to": [
+      90,
+      100,
+      240
+     ],
+     "peak": 520
+    },
+    "q": "Einzel: Du liftest cross in die hintere Ecke. Tippe, wohin du jetzt gehst.",
+    "best": [
+     260,
+     1010
+    ],
+    "rBest": 65,
+    "rGood": 125,
+    "why": {
+     "best": "Zur Mitte, aber leicht zur Seite, auf der der Gegner jetzt steht. Seine geraden Schläge sind kürzer und schneller, die musst du zuerst erreichen. Für Cross-Bälle hast du mehr Zeit.",
+     "good": "Fast. Geh etwas mehr zur Seite des Gegners: Die geraden Bälle kommen schneller."
+    }
+   }
+  ]
+ },
+ {
+  "id": "dc-hold-flick",
+  "v": 2,
+  "theme": "Täuschung & Tempo",
+  "title": "Halten und Flick",
+  "rating": 1250,
+  "lesson": "Täuschung wirkt gegen Gegner, die vorauslaufen: Halte den Schläger kurz, dann entscheide.",
+  "steps": [
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      330,
+      770
+     ],
+     "P": [
+      300,
+      1100
+     ],
+     "A": [
+      300,
+      520
+     ],
+     "B": [
+      320,
+      300
+     ]
+    },
+    "shuttle": {
+     "from": [
+      300,
+      520,
+      150
+     ],
+     "to": [
+      330,
+      720,
+      130
+     ],
+     "peak": 170
+    },
+    "q": "A läuft bei jedem deiner Netzbälle sofort nach vorne. Der Ball kommt knapp unter die Netzkante. Was spielst du?",
+    "options": [
+     {
+      "t": "Ball halten, dann Flick über A",
+      "d": [
+       100,
+       110
+      ],
+      "g": "best",
+      "why": "A kommt jedes Mal ans Netz. Hältst du den Schläger kurz und flickst dann, ist er schon unterwegs: Der Ball geht über ihn hinweg in die freie Ecke."
+     },
+     {
+      "t": "Enger Netzdrop",
+      "d": [
+       320,
+       600
+      ],
+      "g": "good",
+      "why": "Solide, aber A erwartet genau den und ist schon da."
+     },
+     {
+      "t": "Push auf A",
+      "d": [
+       300,
+       520
+      ],
+      "g": "inacc",
+      "why": "A steht vorne und blockt ihn sofort zurück."
+     },
+     {
+      "t": "Hoher Lift ohne Täuschung",
+      "d": [
+       300,
+       90
+      ],
+      "g": "mistake",
+      "why": "Ihr gebt den Angriff ab, ohne dass der Gegner unter Druck war."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dc-slow-drop",
+  "v": 2,
+  "theme": "Täuschung & Tempo",
+  "title": "Langsam statt schnell",
+  "rating": 1200,
+  "lesson": "Tempo wechseln: Gegen tiefe Abwehr ist ein langsamer Drop oft gefährlicher als noch ein Smash.",
+  "steps": [
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      300,
+      1150
+     ],
+     "P": [
+      310,
+      850
+     ],
+     "A": [
+      170,
+      200
+     ],
+     "B": [
+      440,
+      200
+     ]
+    },
+    "shuttle": {
+     "from": [
+      170,
+      200,
+      150
+     ],
+     "to": [
+      310,
+      1120,
+      300
+     ],
+     "peak": 620
+    },
+    "q": "Beide Gegner verteidigen tief hinten und sind bereit. Du bekommst einen hohen Ball in der Mitte. Was spielst du?",
+    "options": [
+     {
+      "t": "Langsamer Drop in die Mitte vors Netz",
+      "d": [
+       305,
+       560
+      ],
+      "g": "best",
+      "why": "Beide Gegner stehen tief und warten auf den Smash. Ein langsamer Drop in die Mitte zwingt sie nach vorne und von unten zu spielen. Dein Partner vorne wartet schon."
+     },
+     {
+      "t": "Smash in die Mitte",
+      "d": [
+       305,
+       250
+      ],
+      "g": "good",
+      "why": "Nicht falsch, aber gegen eine tiefe, bereite Abwehr kommt der Smash oft schnell zurück."
+     },
+     {
+      "t": "Smash an die Seitenlinie",
+      "d": [
+       580,
+       240
+      ],
+      "g": "inacc",
+      "why": "Viel Risiko: Aus der Mitte ist der Weg zur Linie lang, und die Abwehr steht bereit."
+     },
+     {
+      "t": "Clear zurück",
+      "d": [
+       300,
+       80
+      ],
+      "g": "mistake",
+      "why": "Ihr gebt den Angriff ab, obwohl ihr ihn hattet."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sv-flick",
+  "v": 2,
+  "theme": "Aufschlag",
+  "title": "Der Flick-Aufschlag",
+  "rating": 1200,
+  "lesson": "Der Flick-Aufschlag ist eine Überraschung, kein Standard: Nutze ihn, wenn der Rückschläger zu weit vorne steht.",
+  "steps": [
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      340,
+      900
+     ],
+     "P": [
+      300,
+      1150
+     ],
+     "A": [
+      230,
+      455
+     ],
+     "B": [
+      330,
+      240
+     ]
+    },
+    "shuttle": {
+     "from": [
+      340,
+      895,
+      110
+     ],
+     "to": [
+      340,
+      895,
+      110
+     ],
+     "peak": 110
+    },
+    "q": "Du schlägst auf. A steht ganz vorne an der Linie und greift jeden kurzen Aufschlag an. Was spielst du?",
+    "options": [
+     {
+      "t": "Flick-Aufschlag über A",
+      "d": [
+       210,
+       95
+      ],
+      "g": "best",
+      "why": "A steht ganz vorne und will jeden kurzen Aufschlag angreifen. Ein Flick über ihn hinweg erwischt ihn auf dem falschen Fuß."
+     },
+     {
+      "t": "Kurzer Aufschlag an die T",
+      "d": [
+       300,
+       455
+      ],
+      "g": "good",
+      "why": "Der Standard. Gegen einen Gegner, der so weit vorne steht, wird er aber oft angegriffen."
+     },
+     {
+      "t": "Kurzer Aufschlag an die Seitenlinie",
+      "d": [
+       70,
+       455
+      ],
+      "g": "inacc",
+      "why": "Der Weg ist länger, der Ball kommt langsamer an, und A hat einen besseren Winkel."
+     },
+     {
+      "t": "Hoher Aufschlag wie im Einzel",
+      "d": [
+       230,
+       40
+      ],
+      "g": "mistake",
+      "why": "Im Doppel liegt die hintere Aufschlaglinie weiter vorne. Hoch und tief geht der Ball aus, und kürzer wird er gesmasht."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sv-after-flick",
+  "v": 2,
+  "theme": "Aufschlag",
+  "title": "Nach dem Flick-Aufschlag",
+  "rating": 1100,
+  "lesson": "Der Flick-Aufschlag ist ein Lift: Danach verteidigt ihr nebeneinander.",
+  "steps": [
+   {
+    "type": "place",
+    "players": {
+     "Y": [
+      340,
+      895
+     ],
+     "P": [
+      300,
+      1150
+     ],
+     "A": [
+      210,
+      130
+     ],
+     "B": [
+      320,
+      500
+     ]
+    },
+    "shuttle": {
+     "from": [
+      340,
+      895,
+      110
+     ],
+     "to": [
+      210,
+      110,
+      240
+     ],
+     "peak": 520
+    },
+    "q": "Du hast einen Flick-Aufschlag gespielt, A läuft zurück und wird smashen. Tippe, wo ihr beide steht.",
+    "targets": {
+     "Y": {
+      "best": [
+       335,
+       1000
+      ],
+      "rBest": 65,
+      "rGood": 120
+     },
+     "P": {
+      "best": [
+       210,
+       1000
+      ],
+      "rBest": 65,
+      "rGood": 120
+     }
+    },
+    "why": {
+     "best": "Nach dem Flick verteidigt ihr nebeneinander: Dein Partner steht gerade zum Ball, du cross nahe der Mittellinie. Bleibst du vorne, ist der Smash in die Mitte frei.",
+     "good": "Fast. Der gerade Verteidiger steht in Linie mit dem Ball, der Cross-Verteidiger nahe der Mittellinie."
+    }
+   }
+  ]
+ },
+ {
+  "id": "eg-kill",
+  "v": 2,
+  "theme": "Entscheidende Punkte",
+  "title": "Bei 20:20",
+  "rating": 1150,
+  "lesson": "Bei knappem Stand: Druck ja, Risiko nein. Ziel ist die Mitte, nicht die Linie.",
+  "steps": [
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      300,
+      770
+     ],
+     "P": [
+      310,
+      1100
+     ],
+     "A": [
+      260,
+      460
+     ],
+     "B": [
+      380,
+      250
+     ]
+    },
+    "shuttle": {
+     "from": [
+      260,
+      470,
+      150
+     ],
+     "to": [
+      300,
+      720,
+      180
+     ],
+     "peak": 190
+    },
+    "q": "Es steht 20:20. Der Gegner spielt einen Push, der knapp über die Netzkante kommt. Du stehst vorne. Was spielst du?",
+    "options": [
+     {
+      "t": "Steil nach unten in die Mitte",
+      "d": [
+       320,
+       420
+      ],
+      "g": "best",
+      "why": "Der Ball ist über der Netzkante, also nach unten. In der Mitte hast du den meisten Platz bis zu den Linien. Bei 20:20 zählt Sicherheit."
+     },
+     {
+      "t": "Enger Netzdrop",
+      "d": [
+       330,
+       600
+      ],
+      "g": "good",
+      "why": "Sicher, aber du verschenkst die Chance, den Punkt zu machen."
+     },
+     {
+      "t": "Kill an die Seitenlinie",
+      "d": [
+       590,
+       430
+      ],
+      "g": "inacc",
+      "why": "Der Schlag gewinnt oft, aber bei 20:20 ist das Risiko eines Aus-Balls zu groß."
+     },
+     {
+      "t": "Lift nach hinten",
+      "d": [
+       300,
+       90
+      ],
+      "g": "mistake",
+      "why": "Du hattest den Ball über der Netzkante und gibst dem Gegner den Angriff."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eg-serve",
+  "v": 2,
+  "theme": "Entscheidende Punkte",
+  "title": "Aufschlag bei Matchball",
+  "rating": 1050,
+  "lesson": "Bei wichtigen Punkten: dein bester, sicherster Aufschlag, keine Experimente.",
+  "steps": [
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      330,
+      895
+     ],
+     "P": [
+      300,
+      1150
+     ],
+     "A": [
+      235,
+      420
+     ],
+     "B": [
+      300,
+      220
+     ]
+    },
+    "shuttle": {
+     "from": [
+      330,
+      890,
+      110
+     ],
+     "to": [
+      330,
+      890,
+      110
+     ],
+     "peak": 110
+    },
+    "q": "Matchball für euch, du schlägst auf. A steht normal an der Linie. Was spielst du?",
+    "options": [
+     {
+      "t": "Kurzer Aufschlag an die T",
+      "d": [
+       300,
+       460
+      ],
+      "g": "best",
+      "why": "Dein sicherster Aufschlag. Bei Matchball willst du den Ballwechsel spielen, nicht den Aufschlag riskieren."
+     },
+     {
+      "t": "Kurzer Aufschlag an die Seitenlinie",
+      "d": [
+       65,
+       462
+      ],
+      "g": "good",
+      "why": "Geht, aber der Weg ist länger und A bekommt mehr Winkel."
+     },
+     {
+      "t": "Flick-Aufschlag",
+      "d": [
+       210,
+       95
+      ],
+      "g": "inacc",
+      "why": "Kann überraschen, aber A steht nicht zu weit vorne. Unter Druck wird der Flick oft zu kurz und gesmasht."
+     },
+     {
+      "t": "Schneller, flacher Aufschlag",
+      "d": [
+       240,
+       300
+      ],
+      "g": "mistake",
+      "why": "Flach und schnell steigt der Ball zu hoch, und A schlägt ihn sofort nach unten."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rl-defend",
+  "v": 2,
+  "theme": "Ballwechsel",
+  "title": "Von der Abwehr zum Block",
+  "rating": 1200,
+  "lesson": "Abwehr: erst richtig stehen, dann den Smash weg vom Netzspieler blocken.",
+  "steps": [
+   {
+    "type": "place",
+    "players": {
+     "Y": [
+      420,
+      880
+     ],
+     "P": [
+      250,
+      1150
+     ],
+     "A": [
+      390,
+      530
+     ],
+     "B": [
+      440,
+      150
+     ]
+    },
+    "shuttle": {
+     "from": [
+      420,
+      830,
+      60
+     ],
+     "to": [
+      440,
+      130,
+      250
+     ],
+     "peak": 560
+    },
+    "q": "Du liftest gerade in die hintere Ecke. B läuft hin und wird smashen. Tippe, wo ihr beide steht.",
+    "targets": {
+     "Y": {
+      "best": [
+       430,
+       990
+      ],
+      "rBest": 60,
+      "rGood": 115
+     },
+     "P": {
+      "best": [
+       265,
+       1000
+      ],
+      "rBest": 60,
+      "rGood": 115
+     }
+    },
+    "why": {
+     "best": "Nebeneinander verteidigen: Du stehst gerade zum Ball, dein Partner cross nahe der Mittellinie. So deckt ihr den geraden Smash und den Ball durch die Mitte.",
+     "good": "Fast. Der gerade Verteidiger steht in Linie mit dem Ball, der Cross-Verteidiger nahe der Mittellinie."
+    }
+   },
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      430,
+      990
+     ],
+     "P": [
+      265,
+      1000
+     ],
+     "A": [
+      390,
+      530
+     ],
+     "B": [
+      440,
+      140
+     ]
+    },
+    "shuttle": {
+     "from": [
+      440,
+      140,
+      260
+     ],
+     "to": [
+      430,
+      990,
+      90
+     ],
+     "peak": 260
+    },
+    "q": "B smasht gerade auf dich. A steht vorne vor dem Smasher. Was spielst du?",
+    "options": [
+     {
+      "t": "Block cross ans Netz",
+      "d": [
+       120,
+       600
+      ],
+      "g": "best",
+      "why": "A steht vor dem Smasher. Ein Block cross ans Netz geht weg von ihm, und B ist hinten zu weit weg."
+     },
+     {
+      "t": "Flacher Drive cross",
+      "d": [
+       100,
+       330
+      ],
+      "g": "good",
+      "why": "Kann den Angriff brechen, braucht gegen einen harten Smash aber gutes Timing."
+     },
+     {
+      "t": "Block gerade ans Netz",
+      "d": [
+       450,
+       600
+      ],
+      "g": "inacc",
+      "why": "A steht vor dem Smasher und wartet genau auf diesen Ball."
+     },
+     {
+      "t": "Halbhoch in die Mitte",
+      "d": [
+       305,
+       430
+      ],
+      "g": "mistake",
+      "why": "Ein halbhoher Ball in die Mitte ist ein Geschenk für A."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rl-attack",
+  "v": 2,
+  "theme": "Ballwechsel",
+  "title": "Angriff zu Ende spielen",
+  "rating": 1250,
+  "lesson": "Angriff ist eine Kette: Smash, nachrücken, wieder nach unten spielen, bis der Punkt da ist.",
+  "steps": [
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      330,
+      1060
+     ],
+     "P": [
+      300,
+      830
+     ],
+     "A": [
+      180,
+      330
+     ],
+     "B": [
+      430,
+      330
+     ]
+    },
+    "shuttle": {
+     "from": [
+      430,
+      330,
+      120
+     ],
+     "to": [
+      330,
+      1020,
+      280
+     ],
+     "peak": 560
+    },
+    "q": "Der Gegner liftet kurz ins Mittelfeld. Du stehst gut darunter. Was spielst du?",
+    "options": [
+     {
+      "t": "Steiler Smash in die Mitte",
+      "d": [
+       305,
+       350
+      ],
+      "g": "best",
+      "why": "Steil und in die Mitte: Beide Verteidiger zögern, und es gibt wenig Winkel zurück."
+     },
+     {
+      "t": "Smash auf den Körper von B",
+      "d": [
+       430,
+       340
+      ],
+      "g": "good",
+      "why": "Auch stark, Körpersmashes sind schwer zu verteidigen. Die Mitte lässt aber noch weniger Winkel."
+     },
+     {
+      "t": "Drop ans Netz",
+      "d": [
+       450,
+       580
+      ],
+      "g": "inacc",
+      "why": "Aus so guter Position verschenkst du Druck. Der Drop ist besser, wenn die Gegner tief stehen."
+     },
+     {
+      "t": "Clear nach hinten",
+      "d": [
+       300,
+       80
+      ],
+      "g": "mistake",
+      "why": "Du gibst den Angriff ab."
+     }
+    ]
+   },
+   {
+    "type": "place",
+    "who": "Y",
+    "players": {
+     "Y": [
+      330,
+      1060
+     ],
+     "P": [
+      300,
+      820
+     ],
+     "A": [
+      180,
+      340
+     ],
+     "B": [
+      430,
+      340
+     ]
+    },
+    "shuttle": {
+     "from": [
+      305,
+      360,
+      60
+     ],
+     "to": [
+      300,
+      760,
+      120
+     ],
+     "peak": 170
+    },
+    "q": "Dein Smash kommt als kurzer Block zurück, dein Partner nimmt ihn am Netz. Tippe, wohin du gehst.",
+    "best": [
+     305,
+     980
+    ],
+    "rBest": 70,
+    "rGood": 130,
+    "why": {
+     "best": "Nach dem Smash rückst du ins Mittelfeld nach, mittig hinter deinem Partner. Kommt ein halbhoher Ball zurück, kannst du sofort wieder angreifen.",
+     "good": "Fast. Bleib mittig hinter deinem Partner, im Mittelfeld."
+    }
+   },
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      305,
+      980
+     ],
+     "P": [
+      300,
+      800
+     ],
+     "A": [
+      200,
+      520
+     ],
+     "B": [
+      430,
+      330
+     ]
+    },
+    "shuttle": {
+     "from": [
+      200,
+      520,
+      140
+     ],
+     "to": [
+      380,
+      960,
+      190
+     ],
+     "peak": 200
+    },
+    "q": "A pusht flach in dein Mittelfeld, der Ball ist über Netzhöhe. Was spielst du?",
+    "options": [
+     {
+      "t": "Steil nach unten zwischen beide",
+      "d": [
+       305,
+       420
+      ],
+      "g": "best",
+      "why": "Über Netzhöhe heißt: nach unten. Zwischen beide Gegner, damit sie zögern."
+     },
+     {
+      "t": "Drive auf den Körper von A",
+      "d": [
+       210,
+       520
+      ],
+      "g": "good",
+      "why": "A steht nah am Netz, ein harter Ball auf den Körper ist schwer zu blocken. Die Mitte ist aber sicherer."
+     },
+     {
+      "t": "Drop cross ans Netz",
+      "d": [
+       100,
+       600
+      ],
+      "g": "inacc",
+      "why": "Nimmt das Tempo raus, obwohl ihr angreift."
+     },
+     {
+      "t": "Lift nach hinten",
+      "d": [
+       300,
+       80
+      ],
+      "g": "mistake",
+      "why": "Ihr wechselt ohne Not in die Abwehr."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rl-serve",
+  "v": 2,
+  "theme": "Ballwechsel",
+  "title": "Vom Aufschlag in den Ballwechsel",
+  "rating": 1150,
+  "lesson": "Nach dem Aufschlag: Aufschläger vorne, Partner hinten. Was übers Netz kommt, gehört dem Vorderen.",
+  "steps": [
+   {
+    "type": "pick",
+    "players": {
+     "Y": [
+      330,
+      890
+     ],
+     "P": [
+      300,
+      1150
+     ],
+     "A": [
+      235,
+      450
+     ],
+     "B": [
+      300,
+      230
+     ]
+    },
+    "shuttle": {
+     "from": [
+      235,
+      450,
+      140
+     ],
+     "to": [
+      80,
+      1000,
+      150
+     ],
+     "peak": 175
+    },
+    "q": "Du hast kurz aufgeschlagen. A pusht den Ball an die Seite ins Mittelfeld. Wer nimmt ihn?",
+    "options": [
+     {
+      "t": "Partner",
+      "g": "best",
+      "why": "Der Aufschläger bleibt vorne und deckt das Netz. Der Push ins Mittelfeld gehört dem Partner hinten, er läuft nach vorne.",
+      "who": "P"
+     },
+     {
+      "t": "Du",
+      "g": "inacc",
+      "why": "Du erreichst ihn, aber dann ist das Netz leer und dein Partner steht hinter dir im Weg.",
+      "who": "Y"
+     },
+     {
+      "t": "Lassen, der geht aus",
+      "g": "mistake",
+      "why": "Der Push landet klar im Feld, knapp hinter der vorderen Aufschlaglinie."
+     }
+    ]
+   },
+   {
+    "type": "shot",
+    "players": {
+     "Y": [
+      300,
+      790
+     ],
+     "P": [
+      110,
+      1010
+     ],
+     "A": [
+      235,
+      500
+     ],
+     "B": [
+      400,
+      320
+     ]
+    },
+    "shuttle": {
+     "from": [
+      400,
+      330,
+      160
+     ],
+     "to": [
+      260,
+      780,
+      190
+     ],
+     "peak": 200
+    },
+    "q": "Der Gegner spielt den Ball halbhoch durch die Mitte. Du stehst vorne. Was spielst du?",
+    "options": [
+     {
+      "t": "Abfangen und steil nach unten",
+      "d": [
+       300,
+       420
+      ],
+      "g": "best",
+      "why": "Am Netz fängst du alles ab, was über die Netzkante kommt. Steil nach unten in die Mitte."
+     },
+     {
+      "t": "Abfangen, kurz hinters Netz",
+      "d": [
+       450,
+       600
+      ],
+      "g": "good",
+      "why": "Gut, hält den Ball unten. Nach unten schlagen ist aber stärker."
+     },
+     {
+      "t": "Sanfter Push cross ins Mittelfeld",
+      "d": [
+       480,
+       330
+      ],
+      "g": "inacc",
+      "why": "Nicht falsch, aber zu sanft: Der Ball war hoch genug für einen Angriff."
+     },
+     {
+      "t": "Lift nach hinten",
+      "d": [
+       300,
+       80
+      ],
+      "g": "mistake",
+      "why": "Du hattest den Ball über der Netzkante und gibst den Angriff ab."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fm-attack",
+  "v": 2,
+  "theme": "Fehler finden",
+  "title": "Wer steht falsch? Angriff",
+  "rating": 1050,
+  "lesson": "Angriff: einer vorne, einer hinten. Abwehr: nebeneinander.",
+  "steps": [
+   {
+    "type": "pick",
+    "players": {
+     "Y": [
+      180,
+      1180
+     ],
+     "P": [
+      430,
+      1200
+     ],
+     "A": [
+      200,
+      330
+     ],
+     "B": [
+      430,
+      330
+     ]
+    },
+    "shuttle": {
+     "from": [
+      430,
+      1200,
+      260
+     ],
+     "to": [
+      430,
+      1200,
+      260
+     ],
+     "peak": 260
+    },
+    "q": "Dein Partner smasht aus der hinteren Ecke. Wer von euch steht falsch?",
+    "options": [
+     {
+      "t": "Du",
+      "g": "best",
+      "why": "Im Angriff gehört der zweite Spieler nach vorne, vor den Smasher und leicht zur Mitte. Nebeneinander hinten ist eine Abwehrstellung: Kurze Blocks landen frei.",
+      "who": "Y",
+      "fix": [
+       350,
+       830
+      ]
+     },
+     {
+      "t": "Partner",
+      "g": "mistake",
+      "why": "Dein Partner steht richtig: Er smasht aus der Ecke, in die der Ball geflogen ist.",
+      "who": "P"
+     },
+     {
+      "t": "Beide stehen richtig",
+      "g": "mistake",
+      "why": "Nebeneinander ist die Abwehrstellung. Beim eigenen Smash steht einer vorne."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fm-defend",
+  "v": 2,
+  "theme": "Fehler finden",
+  "title": "Wer steht falsch? Abwehr",
+  "rating": 1100,
+  "lesson": "Nach dem Lift: nebeneinander. Der Cross-Verteidiger steht nahe der Mittellinie.",
+  "steps": [
+   {
+    "type": "pick",
+    "players": {
+     "Y": [
+      430,
+      1000
+     ],
+     "P": [
+      300,
+      790
+     ],
+     "A": [
+      380,
+      520
+     ],
+     "B": [
+      440,
+      140
+     ]
+    },
+    "shuttle": {
+     "from": [
+      440,
+      140,
+      260
+     ],
+     "to": [
+      440,
+      140,
+      260
+     ],
+     "peak": 260
+    },
+    "q": "Ihr habt geliftet, B smasht gleich. Wer steht falsch?",
+    "options": [
+     {
+      "t": "Du",
+      "g": "mistake",
+      "why": "Du stehst richtig: gerade zum Ball als Verteidiger.",
+      "who": "Y"
+     },
+     {
+      "t": "Partner",
+      "g": "best",
+      "why": "Nach einem Lift verteidigt ihr nebeneinander. Am Netz hat dein Partner gegen den Smash keine Zeit, und die Mitte hinten ist offen.",
+      "who": "P",
+      "fix": [
+       265,
+       1000
+      ]
+     },
+     {
+      "t": "Beide stehen richtig",
+      "g": "mistake",
+      "why": "Einer vorne, einer hinten ist die Angriffsstellung. Gegen einen Smash steht ihr nebeneinander."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fm-receive",
+  "v": 2,
+  "theme": "Fehler finden",
+  "title": "Wer steht falsch? Return",
+  "rating": 1150,
+  "lesson": "Beim Return: Rückschläger vorne, Partner dahinter, bereit für den nächsten Ball.",
+  "steps": [
+   {
+    "type": "pick",
+    "players": {
+     "Y": [
+      200,
+      900
+     ],
+     "P": [
+      400,
+      900
+     ],
+     "A": [
+      250,
+      445
+     ],
+     "B": [
+      300,
+      230
+     ]
+    },
+    "shuttle": {
+     "from": [
+      250,
+      445,
+      110
+     ],
+     "to": [
+      250,
+      445,
+      110
+     ],
+     "peak": 110
+    },
+    "q": "A schlägt auf deinen Partner auf. Wer steht falsch?",
+    "options": [
+     {
+      "t": "Du",
+      "g": "best",
+      "why": "Der Partner des Rückschlägers steht weiter hinten. Steht ihr beide vorne, ist nach dem Return die ganze hintere Hälfte offen.",
+      "who": "Y",
+      "fix": [
+       215,
+       1110
+      ]
+     },
+     {
+      "t": "Partner",
+      "g": "mistake",
+      "why": "Dein Partner steht richtig: nah an der vorderen Aufschlaglinie, um kurze Aufschläge anzugreifen.",
+      "who": "P"
+     },
+     {
+      "t": "Beide stehen richtig",
+      "g": "mistake",
+      "why": "Zwei Spieler auf einer Linie ganz vorne lassen hinten alles offen."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fm-gap",
+  "v": 2,
+  "theme": "Fehler finden",
+  "title": "Wo ist die Lücke?",
+  "rating": 1200,
+  "lesson": "Lies die Abwehr: Steht der Cross-Verteidiger zu weit außen, smash in die Mitte.",
+  "steps": [
+   {
+    "type": "pick",
+    "players": {
+     "Y": [
+      430,
+      1200
+     ],
+     "P": [
+      350,
+      830
+     ],
+     "A": [
+      430,
+      320
+     ],
+     "B": [
+      90,
+      320
+     ]
+    },
+    "shuttle": {
+     "from": [
+      430,
+      1200,
+      260
+     ],
+     "to": [
+      430,
+      1200,
+      260
+     ],
+     "peak": 260
+    },
+    "q": "Du smasht gleich aus der hinteren Ecke. Welcher Gegner steht falsch?",
+    "options": [
+     {
+      "t": "A",
+      "g": "mistake",
+      "why": "A steht richtig: in Linie mit dem Ball, bereit für den geraden Smash.",
+      "who": "A"
+     },
+     {
+      "t": "B",
+      "g": "best",
+      "why": "Der Cross-Verteidiger gehört nahe an die Mittellinie. B steht an der Seitenlinie, der Smash in die Mitte ist frei.",
+      "who": "B",
+      "fix": [
+       265,
+       320
+      ]
+     },
+     {
+      "t": "Beide stehen richtig",
+      "g": "mistake",
+      "why": "Schau auf den Abstand zwischen A und B: In der Mitte ist viel Platz."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cl-block",
+  "v": 2,
+  "theme": "Absprache",
+  "title": "Wer nimmt den Block?",
+  "rating": 1000,
+  "lesson": "Was vor dem Vorderspieler ans Netz fällt, gehört ihm. Der Hintere bleibt hinten.",
+  "steps": [
+   {
+    "type": "pick",
+    "players": {
+     "Y": [
+      320,
+      1100
+     ],
+     "P": [
+      300,
+      820
+     ],
+     "A": [
+      200,
+      330
+     ],
+     "B": [
+      430,
+      330
+     ]
+    },
+    "shuttle": {
+     "from": [
+      200,
+      330,
+      80
+     ],
+     "to": [
+      330,
+      720,
+      60
+     ],
+     "peak": 150
+    },
+    "q": "Du smasht, dein Partner steht vorne. Der Gegner blockt kurz hinters Netz. Wer nimmt den Ball?",
+    "options": [
+     {
+      "t": "Partner",
+      "g": "best",
+      "why": "Der Block landet direkt vor deinem Partner. Er nimmt ihn, du bleibst hinten und deckst die Breite.",
+      "who": "P"
+     },
+     {
+      "t": "Du",
+      "g": "mistake",
+      "why": "Du kommst zu spät und läufst in deinen Partner. Hinten ist dann alles offen.",
+      "who": "Y"
+     },
+     {
+      "t": "Lassen, der geht ins Netz",
+      "g": "mistake",
+      "why": "Der Block geht übers Netz und fällt ins Feld."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cl-middle",
+  "v": 2,
+  "theme": "Absprache",
+  "title": "Smash durch die Mitte",
+  "rating": 1150,
+  "lesson": "Smash durch die Mitte: Der Cross-Verteidiger nimmt ihn. Dafür steht er nahe der Mittellinie.",
+  "steps": [
+   {
+    "type": "pick",
+    "players": {
+     "Y": [
+      330,
+      1000
+     ],
+     "P": [
+      160,
+      1000
+     ],
+     "A": [
+      230,
+      520
+     ],
+     "B": [
+      150,
+      140
+     ]
+    },
+    "shuttle": {
+     "from": [
+      150,
+      140,
+      260
+     ],
+     "to": [
+      265,
+      1050,
+      80
+     ],
+     "peak": 260
+    },
+    "q": "Ihr verteidigt nebeneinander. B smasht aus der Ecke durch die Mitte zwischen euch. Wer nimmt ihn?",
+    "options": [
+     {
+      "t": "Du",
+      "g": "best",
+      "why": "Du bist der Cross-Verteidiger und stehst nahe der Mittellinie: Der Ball durch die Mitte gehört dir. Dein Partner deckt die gerade Seite.",
+      "who": "Y"
+     },
+     {
+      "t": "Partner",
+      "g": "inacc",
+      "why": "Dein Partner deckt den geraden Smash an seiner Seite. Lauft ihr beide, stoßt ihr zusammen oder keiner schlägt.",
+      "who": "P"
+     },
+     {
+      "t": "Lassen, der geht aus",
+      "g": "mistake",
+      "why": "Der Smash landet mitten im Feld."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cl-out",
+  "v": 2,
+  "theme": "Absprache",
+  "title": "Schlagen oder lassen?",
+  "rating": 1250,
+  "lesson": "Ein flacher Ball, der an deiner Schulter vorbei Richtung Seitenlinie fliegt, geht oft aus. Lass ihn und ruf „Aus“.",
+  "steps": [
+   {
+    "type": "pick",
+    "players": {
+     "Y": [
+      430,
+      1050
+     ],
+     "P": [
+      200,
+      1050
+     ],
+     "A": [
+      300,
+      500
+     ],
+     "B": [
+      320,
+      250
+     ]
+    },
+    "shuttle": {
+     "from": [
+      300,
+      500,
+      150
+     ],
+     "to": [
+      628,
+      1235,
+      60
+     ],
+     "peak": 165
+    },
+    "q": "A spielt einen harten, flachen Drive an deiner Schulter vorbei Richtung Seitenlinie. Was macht ihr?",
+    "options": [
+     {
+      "t": "Lassen, der geht aus",
+      "g": "best",
+      "why": "Der Drive ist zu weit zur Seite gezielt und steigt nicht mehr. Lass ihn: Er landet neben der Seitenlinie."
+     },
+     {
+      "t": "Du",
+      "g": "inacc",
+      "why": "Du rettest einen Ball, der aus gewesen wäre, und spielst ihn aus schlechter Position zurück.",
+      "who": "Y"
+     },
+     {
+      "t": "Partner",
+      "g": "mistake",
+      "why": "Dein Partner steht auf der anderen Seite und kommt nicht hin.",
+      "who": "P"
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -3,17 +3,25 @@ import puzzlesDe from './data/puzzles.de.json' with { type: 'json' };
 import textEn from './data/text.en.json' with { type: 'json' };
 import textFr from './data/text.fr.json' with { type: 'json' };
 import categories from './data/categories.json' with { type: 'json' };
+import batch2De from './data/batch2.de.json' with { type: 'json' };
+import batch2En from './data/batch2.en.json' with { type: 'json' };
+import batch2Fr from './data/batch2.fr.json' with { type: 'json' };
 import { seeded } from '../lib/seeded';
 import type { Category, Hand, Lang, Level, Puzzle, PuzzleText, PuzzleTextFr, Why } from './types';
 
-/** All puzzles in German, in their fixed order (the index is used by codes and the plan). */
-export const PUZ_DE = puzzlesDe as unknown as Puzzle[];
-export const PUZ_EN_TEXT = textEn as unknown as Record<string, PuzzleText>;
+/**
+ * All puzzles in German, in their fixed order (the index is used by codes and the plan).
+ * New batches are only ever appended, so existing indexes and codes never move.
+ */
+export const PUZ_DE = [...puzzlesDe, ...batch2De] as unknown as Puzzle[];
+/** Puzzles added after the original app (field `v`). */
+export const NEW = PUZ_DE.filter((p) => p.v);
+export const PUZ_EN_TEXT = { ...textEn, ...batch2En } as unknown as Record<string, PuzzleText>;
 export const CATS = categories as Category[];
 /** Generated training puzzles (5 sets × 5 per category). */
 export const GEN = PUZ_DE.filter((p) => p.disc === 't');
 
-export const PUZ_FR_TEXT = textFr as unknown as Record<string, PuzzleTextFr>;
+export const PUZ_FR_TEXT = { ...textFr, ...batch2Fr } as unknown as Record<string, PuzzleTextFr>;
 
 /** German puzzles with the texts of a language overlay. */
 function withText(texts: Record<string, PuzzleText>): Puzzle[] {

@@ -2,7 +2,7 @@
 import { S, ST, TG } from '../state';
 import { svg } from '../ui/dom';
 import { renderSVG } from './render';
-import { renderPanel } from '../ui/panel';
+import { renderPanel, chooseOpt } from '../ui/panel';
 
 function placeAt(qx: number,qy: number){
   const st=ST() as any; if(st.type!=='place'||S.phase!=='play'||!S.ready) return;
@@ -17,6 +17,11 @@ function canPlace(){const st=ST();return st.type==='place'&&S.phase==='play'&&S.
 
 export function initCourtInput(){
   svg.addEventListener('pointerdown',e=>{
+    const sp=ST() as any;
+    // pick steps: tapping a player chooses the answer about that player
+    if(sp.type==='pick'&&!S.answers[S.si]&&S.ready){const q=svgPt(e);let bi=-1,bd=75;
+      sp.options.forEach((o: any,i: number)=>{const p=o.who&&sp.players[o.who];if(!p)return;const d=Math.hypot(p[0]-q.x,p[1]-q.y);if(d<bd){bd=d;bi=i;}});
+      if(bi>=0){e.preventDefault();chooseOpt(bi);}return;}
     if(!canPlace())return; const q=svgPt(e), st=ST() as any; let hit: string|null=null, bd=80;
     for(const k of Object.keys(TG(st))){const p=S.taps[k]||st.players[k], d=Math.hypot(p[0]-q.x,p[1]-q.y); if(d<bd){bd=d;hit=k;}}
     drag={k:hit,x0:e.clientX,y0:e.clientY,moved:false,off:e.pointerType==='mouse'?0:75};

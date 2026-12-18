@@ -1,7 +1,7 @@
 // Home screen: today's set, training categories and sets, practice pool, plan preview.
 import { S, T, LANG, PREFS, PUZZLES, G, gradeOf } from '../state';
 import { store } from '../storage/store';
-import { PUZ_DE, CATS, GEN } from '../puzzles/catalog';
+import { PUZ_DE, CATS, GEN, NEW } from '../puzzles/catalog';
 import { ID2CODE } from '../puzzles/codes';
 import { LAUNCH, PRACT, dayIndex, planFor, dailyIds, getDaily, streakNow, untilMidnight, todayStr, type Daily } from '../daily/plan';
 import { track } from '../analytics/goatcounter';
@@ -22,6 +22,12 @@ function renderPlan(){const d0=dayIndex(), rows: string[]=[];
       return `<button class="prow" data-plan="${i}"><span class="pt">${p.title}<small>${p.theme} · ${T.level} ${p.rating} · Code ${ID2CODE[id]}</small></span>${r!=null?`<span class="g g-${gradeOf(r)}">${G[gradeOf(r)].l}</span>`:''}</button>`;}).join('')+`</div></section>`);}
   const all=rows.length*5, uniq=new Set<string>();for(let d=d0+1;d<=d0+20;d++)(planFor(d)||dailyIds(d)).forEach(id=>uniq.add(id));
   homeEl.innerHTML=`<div class="row"><button class="backbtn" data-act="tohome">← ${T.back}</button></div><section class="card"><h3>${T.planT}</h3><p class="small">${T.planSub(uniq.size,all)}</p></section>`+rows.join('');}
+
+/** #neu: every puzzle added after the original app, for trying them out before they come up in the daily set. */
+function renderNew(){
+  homeEl.innerHTML=`<div class="row"><button class="backbtn" data-act="tohome">← ${T.back}</button></div><section class="card"><h3>${T.newT}</h3><p class="small">${T.newSub(NEW.length)}</p><div class="plist">`+
+    NEW.map(n=>{const i=PUZ_DE.indexOf(n),p=PUZZLES[i],r=S.results[p.id];
+      return `<button class="prow" data-plan="${i}"><span class="pt">${p.title}<small>${p.theme} · ${T.level} ${p.rating} · Code ${ID2CODE[p.id]}</small></span>${r!=null?`<span class="g g-${gradeOf(r)}">${G[gradeOf(r)].l}</span>`:`<span class="g g-new">${T.newTag}</span>`}</button>`;}).join('')+`</div></section>`;}
 
 function shareText(){const dd=getDaily(),em={best:'🟩',good:'🟦',inacc:'🟨',mistake:'🟥'};
   const avg=Math.round(dd.ids.reduce((s,id)=>s+(dd.res[id]||0),0)/dd.ids.length*100);
@@ -48,7 +54,7 @@ function renderCat(){const c=CATS[S.cat];
 export function renderHome(){
   document.querySelectorAll<HTMLElement>('.stat').forEach(e=>{e.hidden=!S.sub;});
   homeEl.classList.toggle('center',!S.sub);
-  if(S.sub==='plan'){renderPlan();return;} if(S.sub==='train'){renderTraining();return;} if(S.sub==='cat'){renderCat();return;} if(S.sub==='pool'){renderPractice();return;}
+  if(S.sub==='plan'){renderPlan();return;} if(S.sub==='train'){renderTraining();return;} if(S.sub==='cat'){renderCat();return;} if(S.sub==='pool'){renderPractice();return;} if(S.sub==='new'){renderNew();return;}
   const dd=getDaily(), done=dd.ids.filter(id=>dd.res[id]!=null).length, fin=done===dd.ids.length, sk=streakNow();
   let date='';try{date=new Date().toLocaleDateString(LOCALE[LANG],{weekday:'long',day:'numeric',month:'long'});}catch(e){}
   const sq=dd.ids.map(id=>{const r=dd.res[id];return `<span class="sq ${r==null?'':'r-'+gradeOf(r)}"></span>`;}).join('');

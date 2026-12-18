@@ -1,7 +1,7 @@
 // Court SVG: top view (cm) plus a side strip showing the shuttle height.
 import { S, T, P, ST, TG, MAT, LABEL, LET } from '../state';
 import { svg } from '../ui/dom';
-import type { Pt, Shuttle, Target } from '../puzzles/types';
+import type { PickOption, Pt, Shuttle, Target } from '../puzzles/types';
 
 export const SX=660, HS=300/700;
 
@@ -62,6 +62,21 @@ export function renderSVG(){
       s+=`<circle cx="${t.best[0]}" cy="${t.best[1]}" r="${t.rGood}" class="zone-good"/><circle cx="${t.best[0]}" cy="${t.best[1]}" r="${t.rBest}" class="zone-best"/>`;}
   }
   s+=`<ellipse id="sh-shadow" rx="13" ry="8" fill="rgba(0,0,0,.35)"/><g id="sh-top"><circle r="12" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="3"/><circle r="5" fill="#1A1A1A"/></g>`;
+  // pick steps: numbered badges on the players the answers are about; after answering, where they should stand
+  let post='';
+  if(st.type==='pick'){
+    const a0=S.answers[S.si], hi=answered&&a0?(S.view!=null?S.view:a0.i):-1;
+    st.options.forEach((o: PickOption,i: number)=>{
+      const pl=o.who&&st.players[o.who]; if(!pl) return;
+      const on=i===hi, col=answered?MAT[o.g]:`var(--o${i+1})`;
+      if(answered&&o.fix){
+        if(Math.hypot(o.fix[0]-pl[0],o.fix[1]-pl[1])>20) s+=`<line x1="${pl[0]}" y1="${pl[1]}" x2="${o.fix[0]}" y2="${o.fix[1]}" class="corr-line"/>`;
+        post+=tok(o.fix[0],o.fix[1],o.who!,'ideal');
+      }
+      if(on) post+=`<circle cx="${pl[0]}" cy="${pl[1]}" r="56" class="ring" style="stroke:${col}"/>`;
+      post+=`<g class="tgt${on?' on':''}" transform="translate(${pl[0]+40} ${pl[1]-40})" style="${answered&&!on?'opacity:.6':''}"><circle r="${on?30:24}" style="fill:${col}"/><text y="${on?11:9}" text-anchor="middle">${LET[i]}</text></g>`;
+    });
+  }
   for(const [k,v] of Object.entries(st.players as Record<string,Pt>)){
     const cls=(k==='Y'||k==='P')?'y':'o';
     if(st.type==='place'&&TG(st)[k]){
@@ -72,6 +87,7 @@ export function renderSVG(){
     } else s+=tok(v[0],v[1],k,cls);
   }
   if(st.type==='shot') s+=`<circle cx="${st.players.Y[0]}" cy="${st.players.Y[1]}" r="56" class="ring"/>`;
+  s+=post;
   if(st.type==='place'&&answered){const e=1-Math.pow(1-(S.corr==null?1:S.corr),3);
     for(const [k,t] of Object.entries(TG(st))){const f=S.taps[k]||t.best, x=f[0]+(t.best[0]-f[0])*e, y=f[1]+(t.best[1]-f[1])*e;
       if(Math.hypot(t.best[0]-f[0],t.best[1]-f[1])>20) s+=`<line x1="${f[0]}" y1="${f[1]}" x2="${x}" y2="${y}" class="corr-line"/>`;
